@@ -88,12 +88,12 @@ body.tutting .hint,body.tutting .toast{display:none!important}
 .cgref{width:64px;text-align:center;background:#ffffff0d;border:1px solid #ffffff22;border-radius:12px;padding:2px 2px 3px}.cgref canvas{width:60px;height:66px;display:block}.cgref small{font-size:10px;color:#ffd36a;font-weight:700}
 .cgacc{text-align:center;min-width:66px}.cgacc b{font:900 26px Inter,sans-serif;display:block}.cgacc small{font-size:11px;color:#a9a49a}
 .cgzones{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}.cgzones span{font-size:11px;background:#ffffff10;border:1px solid #ffffff1f;border-radius:999px;padding:4px 8px;color:#cfc9be}.cgzones span b{color:#ffd36a;font-weight:700}.cgzones span.ok{border-color:#5fd38d88}.cgzones span.ok b{color:#5fd38d}.cgzones span.bad{border-color:#e0645a99}.cgzones span.bad b{color:#e0645a}
-.cgwrap{flex:1;min-height:0;position:relative;pointer-events:auto;touch-action:none}.cghelp{position:absolute;left:50%;top:6px;transform:translateX(-50%);font-size:11px;color:#fff;background:#0009;padding:4px 10px;border-radius:999px;white-space:nowrap;pointer-events:none}.cgpanel{pointer-events:auto;background:linear-gradient(0deg,#0d0c0bf2,#0d0c0bc8);border:1px solid #ffffff18;border-radius:18px;padding:6px 8px 8px}.cgctl{display:flex;gap:5px;justify-content:center;margin:4px 0}.cgctl button{flex:1;min-height:34px;border-radius:10px;background:#ffffff12;border:1px solid #ffffff26;color:#f4f1ea;font:700 12px Inter,sans-serif;cursor:pointer;padding:0 2px}.cgctl button.on{background:#5fd38d;color:#08140c;border-color:#5fd38d}
+.cgwrap{flex:1;min-height:0;position:relative;pointer-events:auto;touch-action:none}.cgviews{position:absolute;right:2px;top:34px;display:flex;flex-direction:column;gap:5px;pointer-events:auto}.cgviews button{min-width:52px;min-height:32px;border-radius:10px;background:#0d0c0bcc;border:1px solid #ffffff2a;color:#f4f1ea;font:700 11px Inter,sans-serif;cursor:pointer}.cghelp{position:absolute;left:50%;top:6px;transform:translateX(-50%);font-size:11px;color:#fff;background:#0009;padding:4px 10px;border-radius:999px;white-space:nowrap;pointer-events:none}.cgpanel{pointer-events:auto;background:linear-gradient(0deg,#0d0c0bf2,#0d0c0bc8);border:1px solid #ffffff18;border-radius:18px;padding:6px 8px 8px}.cgctl{display:flex;gap:5px;justify-content:center;margin:4px 0}.cgctl button{flex:1;min-height:34px;border-radius:10px;background:#ffffff12;border:1px solid #ffffff26;color:#f4f1ea;font:700 12px Inter,sans-serif;cursor:pointer;padding:0 2px}.cgctl button.on{background:#5fd38d;color:#08140c;border-color:#5fd38d}
 .cgguards{display:flex;gap:5px;justify-content:center;margin:8px 0 2px;flex-wrap:wrap}.cgguards button{min-width:42px;min-height:36px;border-radius:10px;background:#ffffff12;border:1px solid #ffffff26;color:#f4f1ea;font:800 13px Inter,sans-serif;cursor:pointer}.cgguards button.on{background:#ffd36a;color:#1a1408;border-color:#ffd36a}
 .cgtools{display:flex;gap:7px;justify-content:center;margin:6px 0}.cgtools button{flex:1;max-width:96px;min-height:58px;position:relative;border-radius:14px;background:linear-gradient(180deg,#2a3550,#1c2338);border:2px solid #3a4a70;color:#f4f1ea;font:700 11px Inter,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer}.cgtools button.on{background:linear-gradient(180deg,#7a2a22,#4a1a16);border-color:#ffd36a;box-shadow:0 0 0 2px #ffd36a55}.cgtools button i{position:absolute;left:5px;top:3px;font:800 10px Inter,sans-serif;font-style:normal;color:#ffffffaa}
 .cgbot{display:flex;gap:6px}.cgbot button{flex:1;min-height:46px;border-radius:14px;background:#ffffff12;border:1px solid #ffffff22;color:#e8e3d9;font:700 13px Inter,sans-serif;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 4px}.cgbot button.go{flex:1.3;background:linear-gradient(180deg,#5fd38d,#3aa866);color:#08140c;border:0;font-size:15px}.cgbot button.off{opacity:.45}
 .cgres{position:absolute;inset:0;z-index:3;pointer-events:auto;background:#000c;display:none;align-items:center;justify-content:center;padding:20px}.cgres.on{display:flex}
-.rcard{background:linear-gradient(160deg,#1c1f26,#101216);border:1px solid #ffffff22;border-radius:22px;padding:20px;width:min(340px,100%);text-align:center;animation:tpop .35s ease}.rst{font-size:36px;color:#f5c542;letter-spacing:2px}.rst i{color:#ffffff30;font-style:normal}.rcard h2{margin:6px 0 2px;font:900 24px Inter,sans-serif}.racc{color:#ffd36a;font:800 16px Inter,sans-serif;margin-bottom:12px}.rrow{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #ffffff14;font-size:14px}.rcard p{font-size:12px;color:#a9a49a}.rcard button{margin-top:12px;width:100%;min-height:50px;border-radius:14px;border:0;background:linear-gradient(180deg,#ffd36a,#f0a83a);color:#1a1408;font:800 16px Inter,sans-serif;cursor:pointer}
+.rcard{background:linear-gradient(160deg,#1c1f26,#101216);border:1px solid #ffffff22;border-radius:22px;padding:20px;width:min(340px,100%);text-align:center;animation:rpop .35s ease}@keyframes rpop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:scale(1)}}.rst{font-size:36px;color:#f5c542;letter-spacing:2px}.rst i{color:#ffffff30;font-style:normal}.rcard h2{margin:6px 0 2px;font:900 24px Inter,sans-serif}.racc{color:#ffd36a;font:800 16px Inter,sans-serif;margin-bottom:12px}.rrow{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #ffffff14;font-size:14px}.rcard p{font-size:12px;color:#a9a49a}.rcard button{margin-top:12px;width:100%;min-height:50px;border-radius:14px;border:0;background:linear-gradient(180deg,#ffd36a,#f0a83a);color:#1a1408;font:800 16px Inter,sans-serif;cursor:pointer}
 .tsrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #ffffff14;text-align:left}.tsic{width:42px;height:42px;border-radius:12px;background:#ffffff10;display:flex;align-items:center;justify-content:center;flex:none}.tsx{flex:1;min-width:0}.tsx b{display:block}.tsx small{color:#a9a49a;font-size:12px}.tsdots{display:flex;gap:4px;margin:6px 0}.tsdots i{width:18px;height:5px;border-radius:3px;background:#ffffff22}.tsdots i.on{background:#ffd36a}.tsx em{color:#5fd38d;font-style:normal;font-size:13px}.tbuy[disabled]{opacity:.45}
 body.cutting #labels,body.cutting .toast,body.cutting .evpill,body.cutting .combo,body.cutting .tab,body.cutting .tab2,body.cutting .hint,body.cutting .controls,body.cutting .hud,body.cutting .stick{display:none!important}
 body.cine .hud,body.cine .tab,body.cine .tab2,body.cine .tools,body.cine #hint,body.cine .controls,body.cine #labels,body.cine .trend,body.cine .toast,body.cine .modal{display:none!important}
@@ -149,6 +149,7 @@ body.cine .hud,body.cine .tab,body.cine .tab2,body.cine .tools,body.cine #hint,b
 .up.done{opacity:.55}.up.done em{color:var(--good);font-style:normal;font-size:13px;font-weight:600;white-space:nowrap}
 .up.locked{opacity:.5}
 .hud .goal{pointer-events:auto;cursor:pointer}
+.rbar{margin:8px 0 0}.rbar span{display:flex;gap:8px;align-items:center;font-size:14px}.rbar span b{color:#ffd36a}.rbar i{display:block;height:8px;border-radius:5px;background:#ffffff1c;margin-top:5px;overflow:hidden}.rbar u{display:block;height:100%;background:linear-gradient(90deg,#c9a24e,#ffe08a)}
 .lvrow{display:flex;align-items:center;gap:6px;margin-top:5px;font-size:12px}.lvrow b{background:var(--brass);color:#1d1406;border-radius:6px;padding:1px 6px;font-size:11px}.lvrow span{color:var(--soft);white-space:nowrap}.lvrow i{flex:1;min-width:30px;height:4px;background:#ffffff22;border-radius:4px;overflow:hidden}.lvrow u{display:block;height:100%;width:0;background:linear-gradient(90deg,#d4a24c,#ffd27a)}
 .evpill{position:fixed;left:50%;transform:translateX(-50%);top:calc(max(12px,env(safe-area-inset-top)) + 150px);background:#101822f0;border:1px solid #7cc4ff99;color:var(--ink);border-radius:12px;padding:7px 12px;font:600 12.5px Inter,sans-serif;z-index:6;display:none;pointer-events:none;text-align:center;max-width:90vw;box-shadow:0 6px 18px #0007}
 .evpill b{color:#7cc4ff}.evpill small{display:block;color:var(--soft);font-weight:500;margin-top:2px}
@@ -201,7 +202,7 @@ body.cine .hud,body.cine .tab,body.cine .tab2,body.cine .tools,body.cine #hint,b
 <body>
 <canvas id="c"></canvas>
 <div class="hud">
- <div class="glass stat"><div class="sname" id="sname">Sharp &amp; Co.</div><div class="money" id="money">£0</div><div class="row"><span>Popularity <b id="stars">★☆☆☆☆</b></span><span id="served">0 cuts</span></div><div class="lvrow"><b id="lvl">Lv 1</b><span id="rank">Trainee</span><i><u id="xpbar"></u></i></div><div class="row"><span>Clean <b id="clean" style="letter-spacing:0">100%</b></span><span>Stock <b id="stock" style="letter-spacing:0">100%</b></span></div></div>
+ <div class="glass stat"><div class="sname" id="sname">Sharp &amp; Co.</div><div class="money" id="money">£0</div><div class="row" id="reprow" style="cursor:pointer"><span>Rep <b id="stars">★☆☆☆☆</b></span><span>🔥 <b id="hype" style="letter-spacing:0">0%</b></span></div><span id="served" style="display:none">0 cuts</span><div class="lvrow"><b id="lvl">Lv 1</b><span id="rank">Trainee</span><i><u id="xpbar"></u></i></div><div class="row"><span>Clean <b id="clean" style="letter-spacing:0">100%</b></span><span>Stock <b id="stock" style="letter-spacing:0">100%</b></span></div></div>
  <div class="glass goal"><small>Next upgrade</small><div class="goal-row"><span id="goalname">—</span><b id="goaltxt">£0</b></div><div class="bar"><i id="goalbar"></i></div></div>
 </div>
 <div class="glass hint" id="hint">Opening the shop…</div>
@@ -212,7 +213,7 @@ body.cine .hud,body.cine .tab,body.cine .tab2,body.cine .tools,body.cine #hint,b
 <div class="toast" id="toast"></div><button class="tab2 glass" id="statsbtn" aria-label="Stats" style="top:calc(50% + 132px)">📊<b id="sbadge" class="zero">0</b></button><button class="tab2 glass" id="phonebtn" aria-label="Social media" style="top:calc(50% + 74px)">📱<b id="pbadge" class="zero">!</b></button><div class="trend" id="trend"></div><div class="evpill" id="evpill"></div><div class="combo" id="combo"></div><div class="cinebar t"></div><div class="cinebar b"></div><div class="cinet" id="cinet"></div><button class="cskip" id="cskip">Skip ›</button><div class="camui" id="camui"><div class="vf"><i></i><i></i><i></i><i></i></div><div class="ctop"><span id="cmode"></span><span id="crec"></span></div><div class="cstat" id="cstat"></div><div class="cbar" id="cbarw"><i id="cbar"></i></div><button class="shut" id="cshut" aria-label="Shutter"></button><button class="cx" id="cx" aria-label="Cancel">✕</button></div><button class="tab2 glass" id="savebtn" aria-label="Save game" style="top:calc(50% - 186px)">💾</button><button class="tab2 glass" id="goalsbtn" aria-label="Goals">🏆<b id="gbadge" class="zero">0</b></button><button class="tab glass" id="tab" aria-label="Open upgrades"><span>Upgrades</span><b id="badge">0</b></button>
 <aside class="drawer glass" id="drawer" aria-label="Upgrades"><header><div><h3>Upgrades</h3><small id="dmoney">£0 to spend</small></div><button id="dclose" aria-label="Close">✕</button></header><div id="ulist"></div></aside>
 <div class="modal" id="modal"><div class="glass card"><h2 id="mtitle"></h2><div id="mtext"></div><button class="btn" id="mok">Play</button></div></div>
-<button class="tab2 glass" id="toolsbtn" aria-label="Tool shop" style="top:calc(50% + 190px)">🧰</button><div class="cutg" id="cutg"><div class="cgtop"><div class="cgt"><b id="cgsv"></b><small id="cgwho"></small></div><div class="cgref"><canvas id="cgref" width="180" height="200"></canvas><small>GOAL</small></div><div class="cgacc"><b id="cgacc">0%</b><small>match</small></div></div><div class="cgzones" id="cgzones"></div><div class="cgwrap" id="cgwrap"><div class="cghelp">Drag on the hair to cut · drag the background to turn the head</div></div><div class="cgpanel"><div class="cgguards" id="cgguards"></div><div class="cgctl"><button id="cgrl">⟲</button><button id="cgrr">⟳</button><button id="cgsm">Size −</button><button id="cgsp">Size +</button><button id="cgblend">Blend</button><button id="cgundo">↶ Undo</button></div><div class="cgtools" id="cgtools"></div><div class="cgbot"><button id="cgleave">✋ Leave</button><button id="cgguide">📏 Guide</button><button id="cgshop">🧰 <span id="cgshoptx">Tools</span></button><button id="cgdone" class="go">Finish ✓</button></div></div><div class="cgres" id="cgres"></div></div>
+<button class="tab2 glass" id="toolsbtn" aria-label="Tool shop" style="top:calc(50% + 190px)">🧰</button><div class="cutg" id="cutg"><div class="cgtop"><div class="cgt"><b id="cgsv"></b><small id="cgwho"></small></div><div class="cgref"><canvas id="cgref" width="180" height="200"></canvas><small>GOAL</small></div><div class="cgacc"><b id="cgacc">0%</b><small>match</small></div></div><div class="cgzones" id="cgzones"></div><div class="cgwrap" id="cgwrap"><div class="cghelp">Drag on hair to cut · drag background or 2 fingers to turn · pinch to zoom</div><div class="cgviews" id="cgviews"><button data-v="side">Side</button><button data-v="back">Back</button><button data-v="side2">Side 2</button><button data-v="top">Top</button><button data-v="face">Face</button><button data-v="zin">＋</button><button data-v="zout">－</button></div></div><div class="cgpanel"><div class="cgguards" id="cgguards"></div><div class="cgctl"><button id="cgrl">⟲</button><button id="cgrr">⟳</button><button id="cgsm">Size −</button><button id="cgsp">Size +</button><button id="cgassist" class="on">🎯 Assist</button><button id="cgblend">Blend</button><button id="cgundo">↶ Undo</button></div><div class="cgtools" id="cgtools"></div><div class="cgbot"><button id="cgleave">✋ Leave</button><button id="cgguide">📏 Guide</button><button id="cgshop">🧰 <span id="cgshoptx">Tools</span></button><button id="cgdone" class="go">Finish ✓</button></div></div><div class="cgres" id="cgres"></div></div>
 <div class="tut" id="tut"><div class="spot none" id="tspot"></div><div class="finger" id="tfing">👆</div><div class="tcard" id="tcard"><div class="tbar"><i id="tbar"></i></div><div class="ttop"><span class="tic" id="tic"></span><h3 id="ttl"></h3><span class="tn" id="tnum"></span></div><p id="ttx"></p><div class="tbtns"><button class="tskip" id="tskip">Skip tutorial</button><button class="tnext" id="tnext">Next ›</button></div></div></div>
 <div class="intro" id="intro"><div class="ibg"></div><div class="itext"><div class="pole"></div><h1>Barber Tycoon</h1><p class="by">Made by <b>Harry Crampton</b></p><p class="tap">Tap to start</p></div></div>
 <div class="err" id="err">The 3D engine couldn't load. Check your internet connection and refresh the page.</div>
@@ -230,7 +231,7 @@ import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 window.__bt=1;
 
 /* ======================= game data & save ======================= */
-const SERVICES=[{name:'Buzz cut',price:8,time:3,kind:'buzz',w:14},{name:'Beard trim',price:10,time:3.5,kind:'beard',w:12},{name:'Skin fade',price:15,time:5,kind:'fade',w:55},{name:'Full style',price:22,time:7,kind:'style',w:14},{name:'Colour & cut',price:30,time:6.5,kind:'dye',w:7}];
+const SERVICES=[{name:'Buzz cut',price:8,time:3,kind:'buzz',w:8},{name:'Beard trim',price:10,time:3.5,kind:'beard',w:8},{name:'Skin fade',price:15,time:5,kind:'fade',w:38},{name:'Low taper',price:13,time:5,kind:'taper',w:14},{name:'Burst fade',price:17,time:5.5,kind:'burst',w:12},{name:'Textured fringe',price:19,time:6,kind:'fringe',w:12},{name:'Full style',price:22,time:7,kind:'style',w:8},{name:'Colour & cut',price:30,time:6.5,kind:'dye',w:5}];
 const UP=[
  ['barber0','Hire a barber for chair 1',100,['chair2']],['cleaner','Hire a cleaner (+15% tips)',140,['barber1']],['wccleaner','Hire a toilet cleaner (toilet stays spotless)',110,['chair2']],['greeter','Hire a greeter (more customers)',220,['flyers']],['marshal','Hire parking marshals (more customers drive in)',260,['chair2']],['apprentice','Hire an apprentice (staff cut 15% faster)',380,['barber2']],['shampoo','Hire a shampoo assistant (+£2 a cut)',420,['wash']],
  ['sofa','Waiting sofa (+3 seats)',30,[]],['chair2','Second barber chair',45,[]],['clippers','Pro clippers (cut faster)',60,[]],['shoes','Trainers (walk faster)',50,['chair2']],
@@ -256,7 +257,7 @@ const T=SHOPS[S.cur],RB=S.R[S.cur].bought,NIGHT=T.night;
 const BIZ=(S.biz||'Sharp & Co.').slice(0,24);
 function fitText(x,t,cx,cy,maxW){const m=x.measureText(t).width;if(m>maxW){const f=x.font.match(/(\d+)px/);if(f)x.font=x.font.replace(/\d+px/,Math.max(8,Math.floor(+f[1]*maxW/m))+'px')}x.fillText(t,cx,cy)}
 const perk=i=>S.unlocked>i;// perk i is earned by opening shop i
-const priceOf=sv=>Math.round((sv.price+extras())*T.mult);
+const priceOf=sv=>Math.max(1,Math.round((sv.price+extras())*T.mult*0.7));
 UP.forEach(u=>u.cost=Math.max(5,Math.round(u.cost*1.8*T.mult/5)*5));
 {const st=UP.find(u=>u.id==='shop2');if(S.cur+1<SHOPS.length&&S.unlocked<=S.cur+1){st.name=`Open ${SHOPS[S.cur+1].name} (new shop — your money resets)`;st.cost=T.next;st.req=['chair4','barber3']}else UP.splice(UP.indexOf(st),1)}
 function rateOf(i){const b=S.R[i].bought,h=id=>b.includes(id),n=['barber0','barber1','barber2','barber3'].filter(h).length;if(!n)return 0;const ex=(h('towel')?3:0)+(h('wash')?4:0)+(h('oil')?3:0)+(h('shampoo')?2:0);
@@ -268,6 +269,7 @@ const cutSpeed=()=>(has('clippers')?1.6:1)*(has('clippers2')?1.35:1)*(perk(2)?1.
 const barberSpeed=()=>(has('train2')?1.25:has('train')?0.95:0.6)*(has('apprentice')?1.15:1);
 const speed=()=>has('shoes')?4.4:3.3;
 const chairsBuilt=()=>1+['chair2','chair3','chair4'].filter(has).length;
+const draw=()=>{const f=(S.social&&S.social.f)||0;return 0.1+(S.rep||0)/100*0.75+(S.hype||0)/100*1.5+Math.min(0.35,f/6000)+(chairsBuilt()-1)*0.07+(has('sofa')?.04:0)+(has('flyers')?.2:0)+(has('ads')?.45:0)+(has('reception')?.06:0)+(has('greeter')?.22:0)+(has('marshal')?.15:0)+((S.served||0)<4?1.3:0)};
 const pop=()=>1+(S.stats&&S.stats.rc>=3?Math.max(-0.6,Math.min(0.6,(S.stats.rsum/S.stats.rc-3)*0.3)):0)+Math.min(1.5,((S.social&&S.social.f)||0)/3000)+(chairsBuilt()-1)*0.6+(has('sofa')?.3:0)+(has('flyers')?1.5:0)+(has('ads')?3:0)+(has('reception')?.5:0)+(has('greeter')?1.5:0)+(has('marshal')?1.2:0);
 const patienceBonus=()=>(has('sofa')?6:0)+(has('reception')?18:0);
 const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)],lerp=(a,b,t)=>a+(b-a)*t;
@@ -894,7 +896,7 @@ function lotTick(dt){const mar=has('marshal');LOT.t-=dt;
  MARSHALS.forEach((m,i)=>{const u=m.userData,w=Math.sin(performance.now()/240+i*1.4);u.arms[1].sh.rotation.x=-1.1+w*0.6;u.arms[1].sh.rotation.z=-0.5;u.arms[0].sh.rotation.x=-0.6;u.arms[0].sh.rotation.z=0.35+w*0.25});
  for(let i=LOT.cars.length-1;i>=0;i--){const c=LOT.cars[i];
   if(c.state==='in'){const p=c.path[0];const last=c.path.length===1;if(steer(c,p[0],p[1],last?2.2:mar?6:4.5,dt,false)){c.path.shift();if(!c.path.length){c.state='parked';c.t=rnd(22,40);c.g.rotation.y=Math.PI;
-    if(customers.filter(q=>q.state!=='exit').length<WSEATS.length+STAND.length+STATIONS.length){spawn();const q=customers[customers.length-1];q.mesh.position.set(c.g.position.x+1.6,0,c.g.position.z+1.2);q.path=[V(16.2,c.g.position.z+1.2),V(16.2,-7.3),V(1.2,-7.4),V(0,-7.6),DOOR_IN.clone()]}}}}
+    if(Math.random()<Math.min(0.9,draw()*0.45)&&customers.filter(q=>q.state!=='exit').length<WSEATS.length+STAND.length+STATIONS.length){spawn();const q=customers[customers.length-1];q.mesh.position.set(c.g.position.x+1.6,0,c.g.position.z+1.2);q.path=[V(16.2,c.g.position.z+1.2),V(16.2,-7.3),V(1.2,-7.4),V(0,-7.6),DOOR_IN.clone()]}}}}
   else if(c.state==='parked'){c.t-=dt;if(c.t<=0&&c.bay){c.state='out';c.path=[[16.2,c.bay.z]];c.rev=true}}
   else if(c.state==='out'){const p=c.path[0];if(steer(c,p[0],p[1],c.rev?2:6,dt,c.rev)){c.path.shift();if(c.rev){c.rev=false;c.path=[[18.7,c.bay.z-1.5],[18.7,-15],[20,-16.3],[48,-16.3]]}else if(!c.path.length){scene.remove(c.g);c.bay.car=null;LOT.cars.splice(i,1)}}}}}
 const MARSHALS=[];
@@ -935,7 +937,7 @@ function buildStation(i){const z=SZ[i],g=group(CHAIR_X,0,z,-Math.PI/2);
 function setMirrorLights(s){s.halo.material.color.set('#fff1d6');s.L.intensity=13}
 
 /* ======================= people ======================= */
-const SKIN=['#f0c8a8','#e0b090','#c99070','#a46a48','#7a4a32','#f5d5bc'],HAIR=['#1f1611','#3a271b','#6b4a2e','#a3794a','#121212','#d0b78a','#8a3a1c'];
+const SKIN=['#f0c8a8','#e0b090','#c99070','#a46a48','#7a4a32','#f5d5bc'],HAIR=['#1f1611','#3a271b','#6b4a2e','#a3794a','#121212','#d0b78a','#8a3a1c','#e0c070','#b5562a','#8d8d8d','#2a1a12','#121212'];
 const TOPS=['#2e3a4e','#4a4f55','#6e5a44','#3d4b3a','#7d2f2b','#d8d2c6','#262626','#5b6f86','#8a7660','#334047'],BOTTOMS=['#23272e','#2f3b52','#4a4136','#3a3a3a','#57524a','#1b1d22'];
 const G={thigh:new THREE.CapsuleGeometry(0.072,0.3,4,10),shin:new THREE.CapsuleGeometry(0.058,0.3,4,10),foot:new RoundedBoxGeometry(0.1,0.07,0.25,2,0.03),pelvis:new RoundedBoxGeometry(0.31,0.2,0.2,2,0.07),
  torso:new THREE.CapsuleGeometry(0.165,0.3,6,14),upper:new THREE.CapsuleGeometry(0.052,0.2,4,10),fore:new THREE.CapsuleGeometry(0.044,0.19,4,10),hand:new THREE.SphereGeometry(0.048,10,8),
@@ -1212,7 +1214,10 @@ let bitI=0;function snip(pos,matl){const b=bits[bitI++%bits.length];b.m.material
 /* ======================= customers ======================= */
 const DOOR_OUT=V(0,-9.5),DOOR_IN=V(0,-5.1);
 const STAND=[V(1.9,-5.1),V(2.7,-5.2),V(1.9,-4.3),V(2.7,-4.4)];
-let customers=[],spawnIn=1.5;
+let customers=[],spawnIn=1.5,quietT=30,hudT=1;
+if(S.rep==null){const t=S.stats,avg=t&&t.rc?t.rsum/t.rc:3.5;S.rep=Math.max(8,Math.min(60,15+Math.min(30,(S.served||0)/40)+(avg-3)*8))}if(S.hype==null)S.hype=40;
+function addRep(d,why){S.rep=Math.max(0,Math.min(100,(S.rep||0)+d));if(why&&Math.abs(d)>=1.5)toast(`${d>0?'⭐':'💢'} Reputation ${d>0?'+':''}${d.toFixed(1)} — ${why}`)}
+function addHype(d){S.hype=Math.max(0,Math.min(100,(S.hype||0)+d))}
 function chooseService(){const p=pop(),list=SERVICES.map(s=>({s,w:s.w*(s.kind==='style'?1+p*0.15:1)}));let r=Math.random()*list.reduce((a,b)=>a+b.w,0);for(const x of list){r-=x.w;if(r<=0)return x.s}return SERVICES[0]}
 function spawn(){const sv=chooseService(),vipP=((forceVip||S.served>=5&&Math.random()<0.08)&&(forceVip=false,true)&&!customers.some(o=>o.vip&&o.state!=='exit'))?pick(VIPS):null,m=person({top:vipP?vipP.top:undefined,bottom:vipP?vipP.bottom:undefined,shaggy:sv.kind!=='beard'||Math.random()<.5,beard:sv.kind==='beard'||Math.random()<.35});m.position.copy(DOOR_OUT);
  const el=label('order');el.firstChild.innerHTML=`${sv.kind==='dye'?'🎨 ':''}${sv.name} <em>${fmt(priceOf(sv))}</em>`;const pat=document.createElement('div');pat.className='pat';pat.innerHTML='<i></i>';el.appendChild(pat);
@@ -1230,9 +1235,9 @@ const waiting=()=>customers.filter(c=>c.state==='wait'||c.state==='toWait');
 function leave(c,happy){if(c.seat){c.seat.taken=null;c.seat=null}if(c.station){c.station.cust=null;c.station=null}c.stand=-1;c.mesh.userData.sit=0;c.mesh.position.y=0;
  c.state='exit';c.path=[V(c.mesh.position.x>-5?c.mesh.position.x:-4.2,c.mesh.position.z),V(0.3,-3.9),DOOR_IN.clone(),V(0,-7.6),DOOR_OUT.clone()];if(c.el){c.el.remove();c.el=null}
  if(happy&&!wcBusy&&Math.random()<0.16){wcBusy=c;c.state='toToilet';c.path=[V(c.mesh.position.x>-5?c.mesh.position.x:-4.2,c.mesh.position.z),V(WC.x,4.2),V(WC.x,5.5),V(WC.x,7.25)]}
- if(!happy){S.lost++;review(c,false);if(combo>=3)toast(`💔 Combo lost at <b>x${combo}</b> — a customer walked out`);combo=0;comboPop();hint(c.vip?`${c.vip} got fed up and walked out! Serve VIPs first next time.`:'A customer got fed up of waiting and walked out.')}}
-function finishCut(c){lastCut={p:c.mesh.position.clone(),t:Date.now()};if(Math.random()<0.4){const vis=productMeshes.filter(g=>g.visible);if(vis.length){pick(vis).visible=false;const pr=Math.round(6*T.mult);S.money+=pr;S.total+=pr;setTimeout(()=>floatAt(V(5,-3.4,2.2),'Product sold +'+fmt(pr)),500)}}
- const sv=c.sv,base=priceOf(sv)*(c.vip?6:1)+(c.coffeeTip||0),tip=Math.max(0,Math.round(base*0.35*(c.p/c.max)*(perk(1)?1.25:1)*(has('cleaner')?1.15:1)*(0.55+0.45*(S.wc??1))*tipBoost()*(c.party?2:1))),pay=base+tip;combo++;if(combo>bestCombo)bestCombo=combo;statCut(c);comboPop();addXP((c.vip?50:12)+Math.min(10,combo));mission('serve',1);if(sv.kind==='fade')mission('fade',1);if(sv.kind==='dye')mission('dye',1);if(c.vip)mission('vip',1);mission('earn',pay);mission('combo',combo,true);S.money+=pay;S.total+=pay;S.served++;sfx.ding();if(c.vip){S.vips=(S.vips||0)+1;setTimeout(()=>sfx.ding(),150);toast(`⭐ ${c.vip} loved the cut! <b>+${fmt(pay)}</b>`)}
+ if(!happy){S.lost++;addRep(-2,'a customer walked out');review(c,false);if(combo>=3)toast(`💔 Combo lost at <b>x${combo}</b> — a customer walked out`);combo=0;comboPop();hint(c.vip?`${c.vip} got fed up and walked out! Serve VIPs first next time.`:'A customer got fed up of waiting and walked out.')}}
+function finishCut(c){lastCut={p:c.mesh.position.clone(),t:Date.now()};if(Math.random()<0.4){const vis=productMeshes.filter(g=>g.visible);if(vis.length){pick(vis).visible=false;const pr=Math.round(4*T.mult);S.money+=pr;S.total+=pr;setTimeout(()=>floatAt(V(5,-3.4,2.2),'Product sold +'+fmt(pr)),500)}}
+ const sv=c.sv,base=priceOf(sv)*(c.vip?6:1)+(c.coffeeTip||0),tip=Math.max(0,Math.round(base*0.22*(c.p/c.max)*(perk(1)?1.25:1)*(has('cleaner')?1.15:1)*(0.55+0.45*(S.wc??1))*tipBoost()*(c.party?2:1))),pay=base+tip;combo++;if(combo>bestCombo)bestCombo=combo;statCut(c);comboPop();addXP((c.vip?50:12)+Math.min(10,combo));mission('serve',1);if(sv.kind==='fade')mission('fade',1);if(sv.kind==='dye')mission('dye',1);if(c.vip)mission('vip',1);mission('earn',pay);mission('combo',combo,true);S.money+=pay;S.total+=pay;S.served++;sfx.ding();if(c.vip){S.vips=(S.vips||0)+1;setTimeout(()=>sfx.ding(),150);toast(`⭐ ${c.vip} loved the cut! <b>+${fmt(pay)}</b>`)}
  floatAt(c.mesh.position.clone().setY(2.1),(c.vip?'VIP +':'+')+fmt(pay));checkGoals();return{base,tip}}
 function seatInChair(c,st){c.state='toChair';c.station=st;st.cust=c;if(c.seat){c.seat.taken=null;c.seat=null}c.stand=-1;c.mesh.userData.sit=0;c.mesh.position.y=0;c.path=[V(ZONE_X+0.5,st.z),V(CHAIR_X,st.z)]}
 
@@ -1257,7 +1262,7 @@ function buyUp(u){if(u.id==='shop2'){const nx=S.cur+1,sh=SHOPS[nx];S.money-=u.co
  drawHud();renderMenu();save()}
 
 /* ======================= HUD ======================= */
-function drawHud(){$('money').textContent=fmt(S.money);const st=Math.min(5,Math.max(1,Math.round(1+(pop()-1)/2.2)));$('stars').textContent='★'.repeat(st)+'☆'.repeat(5-st);$('served').textContent=`${S.served} cuts`;
+function drawHud(){$('money').textContent=fmt(S.money);const st=Math.min(5,Math.max(1,Math.round((S.rep||0)/20+0.5)));$('stars').textContent='★'.repeat(st)+'☆'.repeat(5-st);$('hype').textContent=Math.round(S.hype||0)+'%';$('hype').style.color=(S.hype||0)<15?'#ff8a7a':(S.hype||0)>60?'#5fd38d':'';$('served').textContent=`${S.served} cuts`;
  const next=UP.filter(u=>!has(u.id)&&u.req.every(has)).sort((a,b)=>a.cost-b.cost)[0];if(next){$('goalname').textContent=next.name;$('goaltxt').textContent=fmt(next.cost);$('goalbar').style.width=Math.min(100,S.money/next.cost*100)+'%'}
  updateBadge();if($('drawer').classList.contains('on'))renderMenu()}
 
@@ -1280,8 +1285,8 @@ $('roofbtn').addEventListener('click',()=>{cam.out=!cam.out});
 $('recenter').addEventListener('click',()=>{cam.out=false;cam.tYaw=0;cam.tDist=camera.aspect<1?6.5:5.6});
 
 /* ======================= offline + intro ======================= */
-{const away=Math.min((Date.now()-S.seen)/1000,4*3600),n=SHOPS.reduce((a,_,i)=>a+(i<S.unlocked?rateOf(i):0),0);
- if(n&&away>60){const earned=Math.floor(away*n*0.5*(has('manager')?2:1)*(perk(4)?2:1));if(earned>0){S.money+=earned;S.total+=earned;const mins=Math.round(away/60);modal('Welcome back',`<p>While you were away (${mins>=60?Math.floor(mins/60)+'h '+(mins%60)+'m':mins+' min'}), your barbers across your shops kept cutting and earned <b style="color:#d4a24c">${fmt(earned)}</b>.</p>`,'Collect')}}
+{const away=Math.min((Date.now()-S.seen)/1000,2*3600),n=SHOPS.reduce((a,_,i)=>a+(i<S.unlocked?rateOf(i):0),0);
+ if(n&&away>60){const earned=Math.floor(away*n*0.035*(has('manager')?2:1)*(perk(4)?2:1));if(earned>0){S.money+=earned;S.total+=earned;const mins=Math.round(away/60);modal('Welcome back',`<p>While you were away (${mins>=60?Math.floor(mins/60)+'h '+(mins%60)+'m':mins+' min'}), your barbers across your shops kept cutting and earned <b style="color:#d4a24c">${fmt(earned)}</b>.</p>`,'Collect')}}
  else if(!S.served&&S.biz&&S.tut==='old')modal('Barber Tycoon','<ul><li><b>Left side:</b> drag to walk. <b>Right side:</b> swipe to turn the camera. Pinch to zoom.</li><li>Customers sit in the <b>barber chair</b>. Stand on the <b>blue circle</b> behind the chair to cut their hair.</li><li>Be quick — happy customers tip more. If they wait too long they walk out.</li><li>Between cuts: <b>sweep</b> hair off the floor, make <b>coffee</b> for customers who ask, and <b>restock</b> the shelves when products sell.</li><li>Tap <b>Upgrades</b> on the right to hire staff, add chairs and more. Open new shops to earn more per cut and unlock perks.</li></ul>','Open the shop')}
 $('reset').addEventListener('click',()=>modal('Start again?','<p>All your money, upgrades and shops will be lost.</p>','Yes, start again',()=>{NOSAVE=true;try{localStorage.removeItem(KEY)}catch(e){}location.reload()}));
 document.addEventListener('visibilitychange',save);setInterval(save,5000);
@@ -1361,11 +1366,12 @@ const TUT_STEPS=[
  {i:'💷',t:'Money & levels',d:'Every cut earns <b>money and XP</b>. Cut lots in a row for a <b>combo</b> and bigger tips. Level up to earn new ranks!',el:['.hud .stat'],dur:3.5},
  {i:'🛠️',t:'Upgrades',d:'Tap <b>Upgrades</b> to spend your money: more chairs, <b>barbers</b>, decorations, a coffee machine and loads more.',el:['#tab'],dur:3.5},
  {i:'🧰',t:'Tool Shop',d:'Upgrade your <b>clippers, razor and scissors</b> here. Better tools = bigger, smoother cuts and <b>bigger tips</b>.',el:['#toolsbtn'],dur:3.5},
+ {i:'🔥',t:'Getting customers',d:'Customers are <b>hard to get</b>! Post on <b>📱 SnapCuts</b> and <b>hand out flyers</b> outside (yellow circle) to build <b>Buzz</b>. Great cuts raise your <b>Reputation</b>. Tap Rep/🔥 to see them.',el:['#reprow'],dur:4.5},
  {i:'🧹',t:'Keep the shop tidy',d:'<b>Sweep up hair</b>, restock shelves and <b>clean the toilet</b>. Glowing circles on the floor show where jobs are.',dur:3.5},
  {i:'🏆',t:'Goals, SnapCuts & stats',d:'<b>🏆 Goals</b> give rewards, <b>📱 SnapCuts</b> lets you post photos to get followers, and <b>📊 Stats</b> shows your records and reviews.',el:['#goalsbtn','#phonebtn','#statsbtn'],dur:4},
  {i:'🏙️',t:'Open new shops',d:'Save up to open <b>Soho, Mayfair, Dubai</b> and <b>New York</b>. Every new shop pays more per haircut!',el:['#shopsbtn'],dur:3.5},
  {i:'💾',t:'You are ready!',d:'Your game <b>saves by itself</b>. Tap 💾 to copy a save code. Now go and open the doors!',el:['#savebtn'],dur:3.5,last:true}];
-const TUT_TOTAL=TUT_STEPS.reduce((a,s)=>a+s.dur,0);
+TUT_STEPS.forEach(s=>s.dur*=0.78);const TUT_TOTAL=TUT_STEPS.reduce((a,s)=>a+s.dur,0);
 function tutRect(st){if(st.w&&typeof STATIONS!=='undefined'&&STATIONS[0]){const v=new THREE.Vector3(CHAIR_X+0.6,0.6,SZ[0]).project(camera);if(v.z<1&&Math.abs(v.x)<0.95&&Math.abs(v.y)<0.95){const x=(v.x+1)/2*innerWidth,y=(1-v.y)/2*innerHeight;return{l:x-70,t:y-90,r:x+70,b:y+60}}return null}
  if(!st.el)return null;let R=null;st.el.forEach(sel=>{const e=document.querySelector(sel);if(!e||!e.offsetParent&&getComputedStyle(e).position!=='fixed')return;const r=e.getBoundingClientRect();if(!r.width)return;R=R?{l:Math.min(R.l,r.left),t:Math.min(R.t,r.top),r:Math.max(R.r,r.right),b:Math.max(R.b,r.bottom)}:{l:r.left,t:r.top,r:r.right,b:r.bottom}});return R}
 function tutShow(){const st=TUT_STEPS[TUT.i],sp=$('tspot'),fg=$('tfing'),cd=$('tcard');$('tic').textContent=st.i;$('ttl').textContent=st.t;$('ttx').innerHTML=st.d;$('tnum').textContent=(TUT.i+1)+' / '+TUT_STEPS.length;$('tnext').textContent=st.last?"Let's go! ✂️":'Next ›';$('tskip').style.display=st.last?'none':'';
@@ -1456,7 +1462,7 @@ const handle=()=>'@'+(BIZ.toLowerCase().replace(/[^a-z0-9]/g,'')||'barbershop');
 const kfmt=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e4?Math.round(n/1e3)+'K':n>=1e3?(n/1e3).toFixed(1)+'K':String(Math.round(n));
 const postBase=()=>Math.max(10,Math.round(10*T.mult*(1+S.served/300)/5)*5);
 function openPhone(){const SO=S.social||(S.social={f:0,posts:[]});const base=postBase(),fm=1+SO.f/2000;
- const btns=POSTS.map((p,i)=>{const cost=base*p.k,views=Math.round(110*cost/T.mult*p.reach/p.k*fm);return `<button class="shopc ppost" data-post="${i}" ${S.money>=cost?'':'disabled'}><span class="ic">${p.icon}</span><span class="tx"><b>${p.act}</b><span>~${kfmt(views)} views · +${Math.round((p.boost-1)*100)}% customers for ${p.dur}s</span></span><em>${fmt(cost)}</em></button>`}).join('');
+ const btns=POSTS.map((p,i)=>{const cost=base*p.k,views=Math.round(110*cost/T.mult*p.reach/p.k*fm);return `<button class="shopc ppost" data-post="${i}" ${S.money>=cost?'':'disabled'}><span class="ic">${p.icon}</span><span class="tx"><b>${p.act}</b><span>~${kfmt(views)} views · +${[16,28,42][i]} buzz (brings customers in)</span></span><em>${fmt(cost)}</em></button>`}).join('');
  const feed=SO.posts.slice(-4).reverse().map(q=>`<div><b>${q.icon} ${q.name}</b><span>${kfmt(q.views)} views · ${kfmt(q.likes)} ❤️</span></div>`).join('');
  modal('📱 SnapCuts',`<p style="margin-top:-4px"><b>${handle()}</b> · <b style="color:#ff9be3">${kfmt(SO.f)}</b> followers</p><p style="font-size:12px;color:#a9a49a">Post about your shop to get views, likes and followers. Pick a post, then go and <b>take the photo or film the video yourself</b> — better shots get more views. Bigger posts cost more but bring in more customers.</p>
  <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px">${btns}</div>${feed?`<p style="font-size:12px;color:#a9a49a;margin:0 0 4px">Your recent posts</p><div class="feed">${feed}</div>`:''}`,'Close')}
@@ -1464,7 +1470,7 @@ const COMMENTS=['🔥🔥🔥 need this cut','where is this?? 😍','best barber
 function doPost(i,q=1,img=null){const p=POSTS[i],SO=S.social||(S.social={f:0,posts:[]}),cost=postBase()*p.k;if(S.money<cost)return;S.money-=cost;
  const views=Math.round(110*cost/T.mult*p.reach/p.k*(1+SO.f/2000)*rnd(.85,1.15)*q),likes=Math.round(views*rnd(.07,.13)),nf=Math.max(1,Math.round(likes*rnd(.2,.35)));
  SO.f+=nf;mission('post',1);addXP(20);SO.posts.push({icon:p.icon,name:p.name,views,likes});if(SO.posts.length>30)SO.posts.shift();
- const now=Date.now();boost.mult=Math.max(now<boost.until?boost.mult:1,p.boost);boost.until=Math.max(boost.until,now)+p.dur*1000;spawnIn=Math.min(spawnIn,1);
+ const now=Date.now();boost.mult=Math.max(now<boost.until?boost.mult:1,p.boost);boost.until=Math.max(boost.until,now)+p.dur*1000;spawnIn=Math.min(spawnIn,2);const hg=Math.round([16,28,42][i]*Math.min(1.4,0.6+q*0.5));addHype(hg);setTimeout(()=>toast(`🔥 Buzz +${hg} — customers are hearing about you!`),900);
  drawHud();save();sfx.click();setTimeout(()=>sfx.ding(),250);checkGoals();
  const cms=[...COMMENTS].sort(()=>Math.random()-.5).slice(0,3).map(c=>`<b style="color:#f3efe7">@${pick(['jay','tom_k','sam.cuts','mo_','lukey','dan99','reece','alfie'])}${(Math.random()*90|0)}</b> ${c}`).join('<br>');
  modal(`${p.icon} Posted!`,`<div class="pcard">${img?`<img src="${img}" alt="">`:`<div class="im">${p.icon}💈</div>`}<div class="bd"><div class="st"><span id="pv">0 views</span><span id="pl">0 ❤️</span><span style="color:#5fd38d" id="pf">+0 followers</span></div>
@@ -1519,7 +1525,7 @@ const EVENTS=[{id:'rush',name:'⚡ Rush hour!',sub:'Twice as many customers',dur
 let EV=null,evIn=75,lastEv='';const FUSE=V(6.55,-2.9);decal(FUSE.x,FUSE.z,'#f2c830',0.75);const fuseLbl=label('zone','⚡ Fuse box');fuseLbl.style.display='none';
 function startEvent(e){EV={...e,t:e.dur};lastEv=e.id;toast(`<b>${e.name}</b> ${e.sub}`);sfx.note(880,.25);setTimeout(()=>sfx.note(1175,.3),130);
  if(e.id==='power'){renderer.toneMappingExposure*=0.45}
- if(e.id==='party'){for(let k=0;k<4;k++){if(customers.filter(c=>c.state!=='exit').length>=WSEATS.length+STAND.length+STATIONS.length)break;spawn();const c=customers[customers.length-1];c.party=true;c.mesh.position.x+=rnd(-0.8,0.8);c.mesh.position.z-=k*0.7;if(c.el){const t=document.createElement('div');t.className='want';t.textContent='🎉 Party · 2× tips';c.el.appendChild(t)}}}
+ if(e.id==='party'){for(let k=0;k<((S.hype||0)>40?4:2);k++){if(customers.filter(c=>c.state!=='exit').length>=WSEATS.length+STAND.length+STATIONS.length)break;spawn();const c=customers[customers.length-1];c.party=true;c.mesh.position.x+=rnd(-0.8,0.8);c.mesh.position.z-=k*0.7;if(c.el){const t=document.createElement('div');t.className='want';t.textContent='🎉 Party · 2× tips';c.el.appendChild(t)}}}
  if(e.id==='influencer'){forceVip=true;spawnIn=0.2}}
 function endEvent(win){const e=EV;EV=null;$('evpill').style.display='none';fuseLbl.style.display='none';if(e.id==='power')renderer.toneMappingExposure=NIGHT?1.2:1.15;
  if(e.id==='inspect'){if(win){const r=Math.round(80*T.mult);S.money+=r;S.total+=r;addXP(40);drawHud();toast(`🧾 <b>Inspection passed!</b> 5-star hygiene rating · +${fmt(r)}`);mission('inspect',1)}else toast('🧾 The inspector wasn\'t impressed — keep the shop cleaner next time')}
@@ -1556,13 +1562,13 @@ function review(c,happy){const t=ST(),pat=Math.max(0,c.p/c.max);let st;
  let tx=pick(RV[st]);if(happy&&st<=2){tx=CLEAN<0.5?pick(['Hair all over the floor. Sort it out.','Floor was covered in hair 🤢']):(S.wc??1)<0.4?pick(['The toilet was not clean at all 🤢','Disgusting toilet. Clean it please.']):pat<0.35?pick(['Waited ages to be seen.','Way too long a wait.']):tx}
  if(c.vip&&st>=4)tx=pick(['Shoutout to the barbers — fresh for the cameras 📸','My new go-to barber. Telling all my followers!','Best cut in the city. Respect ✂️']);
  const rv={s:st,n:c.vip||pick(RNAMES)+' '+'ABCDEFGHJKLMNPRSTW'[Math.random()*18|0]+'.',t:tx,d:Date.now(),shop:T.name,vip:!!c.vip};
- t.reviews.unshift(rv);if(t.reviews.length>60)t.reviews.pop();t.rc++;t.rsum+=st;updSBadge();
+ t.reviews.unshift(rv);if(t.reviews.length>60)t.reviews.pop();t.rc++;t.rsum+=st;updSBadge();addRep(st>=4?0.8:st<=2?-1.6:0);
  if(st===1||(st===5&&Math.random()<.35)||c.vip)toast(`<span style="color:#f5c542">${'★'.repeat(st)}</span><span style="color:#ffffff40">${'★'.repeat(5-st)}</span> <b>New review</b> from ${esc(rv.n)}: “${esc(rv.t)}”`)}
 function updSBadge(){const t=ST(),n=t.rc-(t.seenR||0),b=$('sbadge');b.textContent=n>9?'9+':n;b.classList.toggle('zero',n<=0)}
 const ago=ms=>{const m=Math.floor((Date.now()-ms)/60000);return m<1?'just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' h ago':Math.floor(m/1440)+' days ago'};
 function openStats(){const t=ST();t.seenR=t.rc;save();updSBadge();const h=Math.floor(t.play/3600),m=Math.floor(t.play%3600/60),avg=t.rc?t.rsum/t.rc:0,L=levelOf();
  const card=(ic,v,l)=>`<div class="sc"><span>${ic}</span><b>${v}</b><small>${l}</small></div>`;
- const cards=[card('✂️',S.served.toLocaleString('en-GB'),'Lifetime haircuts'),card('🔥','x'+t.bestCombo,'Best cutting streak'),card('📆',t.bestDay,'Most cuts in one day'),card('⏱️',h?`${h}h ${m}m`:m?`${m} min`:'<1 min','Time played'),
+ const cards=[card('⭐',Math.round(S.rep||0)+'/100','Barber reputation'),card('✂️',S.served.toLocaleString('en-GB'),'Lifetime haircuts'),card('🔥','x'+t.bestCombo,'Best cutting streak'),card('📆',t.bestDay,'Most cuts in one day'),card('⏱️',h?`${h}h ${m}m`:m?`${m} min`:'<1 min','Time played'),
   card('💷',fmt(S.total),'Money earned'),card('🌟',S.vips||0,'VIPs served'),card('🚪',S.lost||0,'Customers walked out'),card('🎖️','Lv '+L.l,rankOf(L.l))].join('');
  const recent=t.reviews,bars=[5,4,3,2,1].map(k=>{const n=recent.filter(q=>q.s===k).length;return `<div>${k}★<i><u style="width:${recent.length?n/recent.length*100:0}%"></u></i>${n}</div>`}).join('');
  const rv=recent.slice(0,40).map(q=>`<div class="rv${q.s<=2?' bad':''}"><div><b>${esc(q.n)}${q.vip?'<em>VIP</em>':''}</b><span>${'★'.repeat(q.s)}<i>${'★'.repeat(5-q.s)}</i></span></div><p>${esc(q.t)}</p><small>${esc(q.shop)} · ${ago(q.d)}</small></div>`).join('')||'<p style="color:#a9a49a">No reviews yet — serve some customers!</p>';
@@ -1617,9 +1623,10 @@ const GUARDS=[['#0',0.03],['#0.5',0.065],['#1',0.1],['#1.5',0.15],['#2',0.2],['#
 const TOOLS={
  clip:{n:'Clippers',tiers:[{n:'Basic Clippers',c:0,r:0.17,tip:0,d:'Guards #0, #1, #2, #3, #4'},{n:'Pro Clippers',c:120,r:0.2,tip:0.05,d:'Half guards #0.5 & #1.5 · bigger head · +5% tips'},{n:'Cordless Pro',c:600,r:0.23,tip:0.1,d:'Bigger head · smoother blends · +10% tips'},{n:'Gold Clippers',c:2500,r:0.26,tip:0.18,d:'Huge head · super smooth · +18% tips'},{n:'Diamond Clippers',c:9000,r:0.3,tip:0.3,d:'Massive head · perfect blends · +30% tips ✨'}]},
  razor:{n:'Razor',tiers:[{n:'Basic Razor',c:0,r:0.085,tip:0,d:'Shaves to the skin'},{n:'Straight Razor',c:150,r:0.105,tip:0.05,d:'Wider blade · +5% tips'},{n:'Gold Razor',c:900,r:0.125,tip:0.12,d:'Crisp line-ups · +12% tips'},{n:'Laser Razor',c:4000,r:0.15,tip:0.22,d:'Perfect edges · +22% tips ✨'}]},
+ trim:{n:'Trimmer',tiers:[{n:'Basic Trimmer',c:0,r:0.07,tip:0,d:'Small and precise for edges'},{n:'T-Blade Trimmer',c:180,r:0.085,tip:0.04,d:'Sharper line-ups · +4% tips'},{n:'Gold T-Blade',c:1500,r:0.1,tip:0.1,d:'Perfect edges · +10% tips ✨'}]},
  sc:{n:'Scissors',tiers:[{n:'Basic Scissors',c:0,r:0.15,cut:0.08,tip:0,d:'Trims the top a little at a time'},{n:'Thinning Shears',c:100,r:0.18,cut:0.11,tip:0.04,d:'Cuts faster · +4% tips'},{n:'Japanese Steel',c:700,r:0.21,cut:0.14,tip:0.1,d:'Sharper and wider · +10% tips'},{n:'Gold Shears',c:3200,r:0.25,cut:0.18,tip:0.2,d:'Fastest cuts · +20% tips ✨'}]}};
 const toolLv=k=>Math.min((S.tools&&S.tools[k])||0,TOOLS[k].tiers.length-1),toolT=k=>TOOLS[k].tiers[toolLv(k)];
-const toolTip=()=>1+toolT('clip').tip+toolT('razor').tip+toolT('sc').tip;
+const toolTip=()=>1+toolT('clip').tip+toolT('razor').tip+toolT('sc').tip+toolT('trim').tip;
 const toolCost=(k,i)=>Math.max(5,Math.round(TOOLS[k].tiers[i].c*Math.sqrt(T.mult)/5)*5);
 const ICON={clip:'<svg viewBox="0 0 32 32" width="26" height="26"><rect x="10" y="6" width="12" height="22" rx="5" fill="#d9d4ca"/><rect x="9" y="3" width="14" height="5" rx="1.5" fill="#888"/><g fill="#555">'+[11,14,17,20].map(x=>`<rect x="${x}" y="1" width="1.6" height="3"/>`).join('')+'</g><rect x="13" y="13" width="6" height="2" rx="1" fill="#e0645a"/></svg>',
  razor:'<svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 6 L26 6 L26 11 L6 13 Z" fill="#e8ebee" stroke="#9aa" stroke-width="1"/><rect x="18" y="11" width="5" height="18" rx="2" fill="#b98a4e"/></svg>',
@@ -1630,17 +1637,33 @@ const ICON={clip:'<svg viewBox="0 0 32 32" width="26" height="26"><rect x="10" y
 ICON.trim='<svg viewBox="0 0 32 32" width="26" height="26"><rect x="12" y="7" width="8" height="22" rx="4" fill="#f2efe9"/><rect x="11" y="3" width="10" height="4" rx="1" fill="#888"/><rect x="12" y="20" width="8" height="3" fill="#2f6fd8"/></svg>';ICON.sponge='<svg viewBox="0 0 32 32" width="26" height="26"><rect x="5" y="9" width="22" height="15" rx="6" fill="#ff8a3a"/><g fill="#c8601e">'+[[10,13],[16,15],[22,13],[12,19],[19,20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1.6"/>`).join('')+'</g></svg>';
 const ell=(x,y,cx,cy,rx,ry)=>((x-cx)/rx)**2+((y-cy)/ry)**2<=1;
 const yTopH=x=>-1.12*Math.sqrt(Math.max(0,1-x*x)),hxF=y=>y<-0.55?0.9:y<0.32?0.62-(y+0.55)/0.87*0.32:0.3,yBot=x=>x<-0.45?0.78:x<-0.12?0.78+(x+0.45)/0.33*(0.4-0.78):x<0.3?0.4:x<0.62?-0.55+(0.62-x)/0.32*0.87:-0.6;
-function hairPlan(kind){const top=kind==='style'?0.7:kind==='dye'?0.45:kind==='buzz'?0.1:0.5;
- return v=>kind==='buzz'?0.1:kind==='dye'?(v<0.62?0.2:top):v<0.14?0:v<0.3?0.03:v<0.46?0.1:v<0.62?0.2:top}
-function makeHair2D(c){const kind=c.sv.kind,plan=hairPlan(kind),cells=[],st=0.06;
+// target length + zone for every hairstyle. v = height up the head (0 bottom … 1 crown), d = distance from the ear (radians)
+const FADE_KINDS=['fade','style','taper','burst','fringe'];
+function tgt(kind,v,d){switch(kind){
+ case 'buzz':return 0.1;
+ case 'dye':return v<0.62?0.2:0.45;
+ case 'taper':return v<0.09?0.03:v<0.19?0.1:v<0.3?0.2:v<0.62?0.4:0.55;
+ case 'burst':return d<0.36?0:d<0.5?0.03:d<0.64?0.1:d<0.78?0.2:v<0.62?0.45:0.6;
+ case 'fringe':return v<0.2?0.03:v<0.38?0.1:v<0.55?0.2:0.5;
+ case 'style':return v<0.14?0:v<0.3?0.03:v<0.46?0.1:v<0.62?0.2:0.7;
+ default:return v<0.14?0:v<0.3?0.03:v<0.46?0.1:v<0.62?0.2:0.5}}
+function zoneOf(kind,v,d){switch(kind){
+ case 'buzz':return 'all';case 'dye':return v<0.62?'sides':'top';
+ case 'taper':return v<0.3?'taper':v<0.62?'sides4':'top';
+ case 'burst':return d<0.78?'burst':v<0.62?'sides4':'top';
+ case 'fringe':return v<0.55?'fade':'top';
+ default:return v<0.14?'base':v<0.62?'fade':'top'}}
+function tgtRange(kind,v,d){let lo=9,hi=-1;for(const dv of[-0.07,0,0.07])for(const dd of[-0.06,0,0.06]){const t=tgt(kind,Math.max(0,Math.min(1,v+dv)),Math.max(0,d+dd));lo=Math.min(lo,t);hi=Math.max(hi,t)}return[lo,hi]}
+function hairPlan(kind){return v=>tgt(kind,v,9)}
+function makeHair2D(c){const kind=c.sv.kind,cells=[],st=0.06;
  for(let y=-1.16;y<1.12;y+=st)for(let x=-1.04;x<1.04;x+=st){const cx=x+st/2,cy=y+st/2;
-  if(ell(cx,cy,0,0,1.0,1.12)&&cy<yBot(cx)&&cx<hxF(cy)&&!ell(cx,cy,0.03,0.12,0.21,0.31)){const v=Math.max(0,Math.min(1,(yBot(cx)-cy)/(yBot(cx)-yTopH(cx)))),zone=kind==='buzz'?'all':kind==='dye'?(v<0.62?'sides':'top'):v<0.14?'base':v<0.62?'fade':'top';
-   const lo=Math.min(plan(Math.max(0,v-0.07)),plan(Math.min(1,v+0.07))),hi=Math.max(plan(Math.max(0,v-0.07)),plan(Math.min(1,v+0.07)));cells.push({gi:Math.round((x+1.04)/st),gj:Math.round((y+1.16)/st),x:cx,y:cy,v,k:'hair',zone:kind==='beard'?null:zone,T:kind==='beard'?null:plan(v),lo,hi,L:v>0.62?rnd(0.85,1):rnd(0.6,0.8),st:0,dy:0})}
+  if(ell(cx,cy,0,0,1.0,1.12)&&cy<yBot(cx)&&cx<hxF(cy)&&!ell(cx,cy,0.03,0.12,0.21,0.31)){const v=Math.max(0,Math.min(1,(yBot(cx)-cy)/(yBot(cx)-yTopH(cx)))),d=Math.hypot(cx-0.03,cy-0.12)*1.05,zone=zoneOf(kind,v,d),[lo,hi]=tgtRange(kind,v,d);
+   cells.push({gi:Math.round((x+1.04)/st),gj:Math.round((y+1.16)/st),x:cx,y:cy,v,k:'hair',zone:kind==='beard'?null:zone,T:kind==='beard'?null:tgt(kind,v,d),lo,hi,L:v>0.62?rnd(0.85,1):rnd(0.6,0.8),st:0,dy:0})}
   if(kind==='beard'){const jaw=ell(cx,cy,0.42,0.55,0.56,0.52)&&cy>0.32&&cx>-0.02;const mouth=cx>0.7&&cy>0.4&&cy<0.56;
    if(jaw&&!mouth&&!ell(cx,cy,0.03,0.12,0.21,0.31))cells.push({gi:Math.round((x+1.04)/st),gj:Math.round((y+1.16)/st),x:cx,y:cy,v:0,k:'beard',zone:'beard',T:0.2,L:rnd(0.5,0.62),st:0,dy:0});
    else{const yj=0.55+0.52*Math.sqrt(Math.max(0,1-((cx-0.42)/0.56)**2));if(cx>-0.1&&cx<0.62&&cy>=yj&&cy<yj+0.2)cells.push({gi:Math.round((x+1.04)/st),gj:Math.round((y+1.16)/st),x:cx,y:cy,v:0,k:'neck',zone:'neck',T:0,L:rnd(0.2,0.3),st:0,dy:0})}}}
  return{cells,kind,dyeTo:pick(['#2f7de1','#f2d24a','#e64aa0','#eeeeee','#3fc46b','#c0392b','#8e44ad']),t:0}}
-const ZINFO={all:['All over','Clippers #1 everywhere'],base:['Bottom','Razor to the skin'],fade:['Fade','#0 → #1 → #2 going up'],top:['Top','Scissors to length'],sides:['Sides','Clippers #2'],beard:['Beard','Clippers #2'],cheek:['Line-up','Razor the cheeks clean'],clean:['Clean up','Sponge off loose hair'],neck:['Neckline','Razor it clean'],style:['Style','Comb the top up'],dye:['Colour','Paint the top']};
+const ZINFO={all:['All over','Clippers #1 everywhere'],base:['Bottom','Razor to the skin'],fade:['Fade','#0 → #1 → #2 going up'],top:['Top','Scissors to length'],sides:['Sides','Clippers #2'],beard:['Beard','Clippers #2'],cheek:['Line-up','Razor the cheeks clean'],clean:['Clean up','Sponge off loose hair'],patch:['Bald patch!','You cut too deep'],neck:['Neckline','Razor it clean'],style:['Style','Comb the top up'],dye:['Colour','Paint the top'],taper:['Taper','#0 → #1 → #2 low at the ears & neck'],burst:['Burst','Razor → #0 → #1 → #2 round the ear'],sides4:['Sides','Clippers #4'],fringe:['Fringe','Comb the top forward']};
 function drawHead(x,g,H,R,cx,cy,ref){const P=(u,v)=>[cx+u*R,cy+v*R];x.save();
  // neck + cape
  x.fillStyle=g.skin;x.beginPath();x.moveTo(...P(-0.42,0.5));x.lineTo(...P(0.5,0.6));x.lineTo(...P(0.55,1.45));x.lineTo(...P(-0.5,1.45));x.fill();
@@ -1656,52 +1679,56 @@ function drawHead(x,g,H,R,cx,cy,ref){const P=(u,v)=>[cx+u*R,cy+v*R];x.save();
  // hair
  const hc=new THREE.Color(g.hair),dc=new THREE.Color(H.dyeTo),tmp=new THREE.Color(),s=0.064*R;
  const col=(c,k)=>{tmp.copy(hc).lerp(dc,c.dy||0);if(k)tmp.multiplyScalar(k);return '#'+tmp.getHexString()};
- const LEN=c=>ref?(c.T??c.L):c.L,ST=c=>ref?(H.kind==='style'&&c.zone==='top'?1:0):c.st,DY=c=>ref?(H.kind==='dye'&&c.zone==='top'?1:0):c.dy;
+ const LEN=c=>ref?(c.T??c.L):c.L,ST=c=>ref?((H.kind==='style'||H.kind==='fringe'&&c.x>-0.2)&&c.zone==='top'?1:0):c.st,DY=c=>ref?(H.kind==='dye'&&c.zone==='top'?1:0):c.dy;
  const cs=H.cells.map(c=>({x:c.x,y:c.y,L:LEN(c),st:ST(c),dy:DY(c),k:c.k}));
  {const GW=36,GH=40;let oc=drawHead.oc;if(!oc){oc=drawHead.oc=document.createElement('canvas');oc.width=GW;oc.height=GH}const ox=oc.getContext('2d'),id=ox.createImageData(GW,GH),d=id.data;
   cs.forEach(c=>{if(c.L<=0.004)return;tmp.copy(hc).lerp(dc,c.dy||0);const q=Math.min(1,c.L/0.34),a=0.2+0.8*q*q*(3-2*q),o=(c.gj*GW+c.gi)*4;if(c.gi<0||c.gi>=GW||c.gj<0||c.gj>=GH)return;d[o]=Math.round(Math.pow(tmp.r,1/2.2)*255);d[o+1]=Math.round(Math.pow(tmp.g,1/2.2)*255);d[o+2]=Math.round(Math.pow(tmp.b,1/2.2)*255);d[o+3]=Math.round(a*255)});
   ox.putImageData(id,0,0);x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';const[ax,ay]=P(-1.04,-1.16);x.drawImage(oc,ax,ay,GW*0.06*R,GH*0.06*R);
   x.fillStyle='rgba(0,0,0,.18)';cs.forEach((c,i)=>{if(c.L<0.02||c.L>0.25)return;const[px,py]=P(c.x,c.y);const h1=(i*7919)%97/97,h2=(i*104729)%89/89;x.fillRect(px+(h1-0.5)*s,py+(h2-0.5)*s,Math.max(1,R*0.008),Math.max(1,R*0.008));x.fillRect(px+(h2-0.5)*s,py+(h1-0.5)*s,Math.max(1,R*0.008),Math.max(1,R*0.008))})}
  const vol=cs.filter(c=>c.L>0.26).sort((a,b)=>a.L-b.L);
- [0.62,1].forEach(pass=>vol.forEach(c=>{let dx=c.x,dy=c.y+0.25;const n=Math.hypot(dx,dy)||1;dx/=n;dy/=n;if(c.st>0){dx=dx*(1-c.st)+0.45*c.st;dy=dy*(1-c.st)-1*c.st}const off=(c.L-0.24)*0.24*(1+c.st*0.9),[px,py]=P(c.x+dx*off,c.y+dy*off);
+ [0.62,1].forEach(pass=>vol.forEach(c=>{let dx=c.x,dy=c.y+0.25;const n=Math.hypot(dx,dy)||1;dx/=n;dy/=n;if(c.st>0){if(H.kind==='fringe'){dx=dx*(1-c.st)+1*c.st;dy=dy*(1-c.st)+0.25*c.st}else{dx=dx*(1-c.st)+0.45*c.st;dy=dy*(1-c.st)-1*c.st}}const off=(c.L-0.24)*0.24*(1+c.st*0.9),[px,py]=P(c.x+dx*off,c.y+dy*off);
   x.fillStyle=col(c,pass<1?0.62:1);x.beginPath();x.arc(px,py,s*(0.5+c.L*0.75)*(pass<1?1.12:1),0,7);x.fill()}));
- x.lineWidth=Math.max(1,R*0.012);vol.forEach((c,i)=>{if(i%2)return;let dx=c.x,dy=c.y+0.25;const n=Math.hypot(dx,dy)||1;dx/=n;dy/=n;if(c.st>0){dx=dx*(1-c.st)+0.45*c.st;dy=dy*(1-c.st)-c.st}const off=(c.L-0.24)*0.24*(1+c.st*0.9),[px,py]=P(c.x+dx*off,c.y+dy*off);x.strokeStyle=col(c,1.35);x.beginPath();x.moveTo(px-dx*s*0.4,py-dy*s*0.4);x.lineTo(px+dx*s*0.9+dy*s*0.3,py+dy*s*0.9-dx*s*0.3);x.stroke()});
+ x.lineWidth=Math.max(1,R*0.012);vol.forEach((c,i)=>{if(i%2)return;let dx=c.x,dy=c.y+0.25;const n=Math.hypot(dx,dy)||1;dx/=n;dy/=n;if(c.st>0){if(H.kind==='fringe'){dx=dx*(1-c.st)+c.st;dy=dy*(1-c.st)+0.25*c.st}else{dx=dx*(1-c.st)+0.45*c.st;dy=dy*(1-c.st)-c.st}}const off=(c.L-0.24)*0.24*(1+c.st*0.9),[px,py]=P(c.x+dx*off,c.y+dy*off);x.strokeStyle=col(c,1.35);x.beginPath();x.moveTo(px-dx*s*0.4,py-dy*s*0.4);x.lineTo(px+dx*s*0.9+dy*s*0.3,py+dy*s*0.9-dx*s*0.3);x.stroke()});
  // ear on top
  x.fillStyle=g.skin;x.beginPath();x.ellipse(...P(0.03,0.12),0.17*R,0.27*R,0,0,7);x.fill();x.strokeStyle='rgba(120,60,40,.45)';x.lineWidth=R*0.03;x.beginPath();x.ellipse(...P(0.04,0.12),0.09*R,0.17*R,0,-1.2,2.2);x.stroke();
  x.restore()}
 // ---------- 3D haircut: the customer's real head in the chair, close-up ----------
 const SHADOW=new THREE.Color(),STUB=new THREE.Color('#141418'),HWS=96,HHS=80,RAYC=new THREE.Raycaster(),HV=new THREE.Vector3(),HV2=new THREE.Vector3();
 const yB3=z=>z<-0.3?-0.62:z<0.3?-0.62+(z+0.3)/0.6*0.42:z<0.55?-0.2+(z-0.3)/0.25*0.56:0.36;
-function makeHair3(c,ws=HWS,hs=HHS){const kind=c.sv.kind,plan=hairPlan(kind),geo=new THREE.SphereGeometry(1,ws,hs),P=geo.attributes.position,n=P.count;
- const H={kind,n,geo,b:new Float32Array(n*3),L:new Float32Array(n),st:new Float32Array(n),dy:new Float32Array(n),T:new Float32Array(n).fill(-1),lo:new Float32Array(n),hi:new Float32Array(n),zone:new Array(n).fill(null),w:new Float32Array(n),v:new Float32Array(n),nz:new Float32Array(n),band:new Uint8Array(n),k:new Uint8Array(n),dyeTo:pick(['#2f7de1','#f2d24a','#e64aa0','#eeeeee','#3fc46b','#c0392b','#8e44ad']),undo:[],bits:[],ws};
- for(let i=0;i<n;i++){const x=P.getX(i),y=P.getY(i),z=P.getZ(i);H.b[i*3]=x;H.b[i*3+1]=y;H.b[i*3+2]=z;H.w[i]=Math.sqrt(Math.max(0.04,1-y*y));H.nz[i]=0.84+Math.random()*0.3;
+function makeHair3(c,ws=HWS,hs=HHS){const kind=c.sv.kind,geo=new THREE.SphereGeometry(1,ws,hs),P=geo.attributes.position,n=P.count,curly=(c.curly??(c.curly=Math.random()<0.3));
+ const H={kind,n,geo,curly,b:new Float32Array(n*3),L:new Float32Array(n),st:new Float32Array(n),dy:new Float32Array(n),T:new Float32Array(n).fill(-1),lo:new Float32Array(n),hi:new Float32Array(n),zone:new Array(n).fill(null),w:new Float32Array(n),v:new Float32Array(n),nz:new Float32Array(n),band:new Uint8Array(n),k:new Uint8Array(n),hm:new Float32Array(n),dyeTo:pick(['#2f7de1','#f2d24a','#e64aa0','#eeeeee','#3fc46b','#c0392b','#8e44ad']),undo:[],bits:[],ws};
+ for(let i=0;i<n;i++){const x=P.getX(i),y=P.getY(i),z=P.getZ(i);H.b[i*3]=x;H.b[i*3+1]=y;H.b[i*3+2]=z;H.w[i]=Math.sqrt(Math.max(0.04,1-y*y));H.nz[i]=curly?0.72+Math.random()*0.5:0.84+Math.random()*0.3;
   const ear=Math.abs(x)>0.8&&Math.abs(y+0.02)<0.28&&Math.abs(z)<0.22,yb=yB3(z),hair=y>yb&&!ear;
-  if(hair){const v=Math.max(0,Math.min(1,(y-yb)/(1-yb)));H.v[i]=v;H.k[i]=1;{const sm=Math.min(1,Math.max(0,(v-0.4)/0.4)),ix=i%(ws+1),iy=(i/(ws+1))|0;H.L[i]=0.6+0.32*sm*sm*(3-2*sm)+0.025*Math.sin(ix*0.55)*Math.cos(iy*0.7)}
-   if(kind!=='beard'){H.zone[i]=kind==='buzz'?'all':kind==='dye'?(v<0.62?'sides':'top'):v<0.14?'base':v<0.62?'fade':'top';H.T[i]=plan(v);const a=plan(Math.max(0,v-0.07)),bq=plan(Math.min(1,v+0.07));H.lo[i]=Math.min(a,bq);H.hi[i]=Math.max(a,bq);
-    if(kind!=='buzz'&&kind!=='dye')for(const th of [0.14,0.3,0.46,0.62])if(Math.abs(v-th)<0.011)H.band[i]=1;if(kind==='dye'&&Math.abs(v-0.62)<0.011)H.band[i]=1}}
+  if(hair){const v=Math.max(0,Math.min(1,(y-yb)/(1-yb))),ex=Math.sign(x||1)*0.97,el=Math.hypot(ex,0.02),d=Math.acos(Math.max(-1,Math.min(1,(x*ex-y*0.02)/el)));H.v[i]=v;H.k[i]=1;
+   {const sm=Math.min(1,Math.max(0,(v-0.4)/0.4)),ix=i%(ws+1),iy=(i/(ws+1))|0;H.L[i]=0.6+0.32*sm*sm*(3-2*sm)+(curly?0.06*Math.sin(ix*1.7)*Math.cos(iy*1.9)+0.03*Math.sin(ix*3.1+iy*2.3):0.025*Math.sin(ix*0.55)*Math.cos(iy*0.7))}
+   if(kind!=='beard'){H.zone[i]=zoneOf(kind,v,d);H.T[i]=tgt(kind,v,d);const[lo,hi]=tgtRange(kind,v,d);H.lo[i]=lo;H.hi[i]=hi}}
   else if(kind==='beard'&&!ear&&z>0.05){const mouth=z>0.75&&y>-0.6&&y<-0.3&&Math.abs(x)<0.4;
    if(y<-0.25&&y>-0.97&&!mouth){H.k[i]=2;H.L[i]=0.56+0.02*Math.sin(i*0.37);H.zone[i]='beard';H.T[i]=H.lo[i]=H.hi[i]=0.2}
    else if(y>=-0.25&&y<0.02&&z>0.2&&Math.abs(x)>0.45){H.k[i]=3;H.L[i]=rnd(0.05,0.09);H.zone[i]='cheek';H.T[i]=H.lo[i]=H.hi[i]=0}}}
- geo.setAttribute('color',new THREE.BufferAttribute(new Float32Array(n*3),3));H.dirty=true;return H}
+ // guide lines wherever the target length changes between neighbouring points
+ const W1=ws+1;for(let i=0;i<n;i++){if(H.T[i]<0||H.k[i]!==1)continue;const ix=i%W1,iy=(i/W1)|0;for(const[a,b2]of[[1,0],[0,1]]){const j=(iy+b2)*W1+((ix+a)%W1);if(j<n&&H.k[j]===1&&H.T[j]>=0&&Math.abs(H.T[j]-H.T[i])>0.005){H.band[i]=1;break}}}
+ geo.setAttribute('color',new THREE.BufferAttribute(new Float32Array(n*3),3));geo.setAttribute('hm',new THREE.BufferAttribute(H.hm,1));H.dirty=true;return H}
+let STRAND=null;function strandTex(){if(STRAND)return STRAND;const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle='#808080';x.fillRect(0,0,128,128);for(let k=0;k<900;k++){const px=Math.random()*128,py=Math.random()*128,l=6+Math.random()*16,v=Math.random()<0.5?40+Math.random()*60:170+Math.random()*80;x.strokeStyle=`rgb(${v|0},${v|0},${v|0})`;x.globalAlpha=0.55;x.lineWidth=1;x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+2,py+l/2,px+(Math.random()-0.5)*4,py+l);x.stroke()}const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace=THREE.NoColorSpace;return STRAND=t}
 function buildCutHead(c){const H=c.hair3,u=c.mesh.userData;if(c.cutHead)return c.cutHead;let skin=new THREE.Color('#e0b090');
  const hide=[G.head,G.eye,G.nose,G.hairShort,G.mop,G.hairBack,G.cap,G.beard];c.mesh.traverse(m=>{if(!m.isMesh)return;if(m.geometry===G.head)skin=m.material.color.clone();if(hide.includes(m.geometry)||m===u.quiff)m.visible=false});
  const g=new THREE.Group();g.position.set(0,1.63,0.005);g.scale.set(0.103,0.123,0.112);c.mesh.add(g);
- const mesh=new THREE.Mesh(H.geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.95,envMapIntensity:.15}));mesh.castShadow=true;g.add(mesh);
+ const hmat=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.92,envMapIntensity:.15});hmat.onBeforeCompile=sh=>{sh.uniforms.strandT={value:strandTex()};sh.uniforms.curlT={value:H.curly?1:0};sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute float hm;varying float vHm;varying vec2 vSu;').replace('#include <begin_vertex>','#include <begin_vertex>\nvHm=hm;vSu=uv;');sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D strandT;uniform float curlT;varying float vHm;varying vec2 vSu;').replace('#include <color_fragment>','#include <color_fragment>\nvec2 su=vSu*vec2(56.0,30.0);if(curlT>0.5)su=vSu*vec2(80.0,60.0)+vec2(sin(vSu.y*300.0)*0.15,0.0);float sv=texture2D(strandT,su).r;diffuseColor.rgb*=mix(1.0,0.55+sv*0.9,vHm);')};hmat.customProgramCacheKey=()=>'hairhead';const mesh=new THREE.Mesh(H.geo,hmat);mesh.castShadow=true;g.add(mesh);
  const sk=new THREE.MeshStandardMaterial({color:skin,roughness:.6}),dk=new THREE.MeshStandardMaterial({color:'#1a1410',roughness:.4}),hm=new THREE.MeshStandardMaterial({color:u.hairM.color,roughness:.8});
  const add=(geo,m,x,y,z,sx,sy,sz)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.scale.set(sx,sy,sz);g.add(o);return o},sp=new THREE.SphereGeometry(1,16,12);
  [-1,1].forEach(s=>{add(sp,sk,s*0.97,-0.03,0.03,0.13,0.26,0.19);add(sp,dk,s*0.33,0.1,0.92,0.08,0.08,0.06);add(new THREE.BoxGeometry(1,1,1),hm,s*0.34,0.3,0.92,0.26,0.05,0.06).rotation.z=-s*0.12});
  add(sp,sk,0,-0.08,1.0,0.13,0.16,0.14);const mo=add(new THREE.TorusGeometry(1,0.25,6,16,Math.PI),new THREE.MeshStandardMaterial({color:'#8a4a3a',roughness:.5}),0,-0.38,0.92,0.16,0.08,0.1);mo.rotation.z=Math.PI;
  c.cutHead={g,mesh,skin};H.hc=u.hairM.color.clone();H.skin=skin;H.dirty=true;updHead(c);return c.cutHead}
 function updHead(c){const H=c.hair3;if(!H||!H.dirty||!c.cutHead)return;H.dirty=false;const P=H.geo.attributes.position,C=H.geo.attributes.color,n=H.n,sk=H.skin,hc=H.hc,dc=new THREE.Color(H.dyeTo),t=new THREE.Color(),wh=new THREE.Color('#ffffff'),gd=CUTG&&CUTG.c===c&&CUTG.guide;
- for(let i=0;i<n;i++){const L=H.L[i],bx=H.b[i*3],by=H.b[i*3+1],bz=H.b[i*3+2],st=H.st[i];let r=1+(L<0.3?L*0.3:0.09+(L-0.3)*0.28);let px=bx*r,py=by*r,pz=bz*r;if(st>0){py+=st*L*0.22;pz+=st*L*0.14}P.setXYZ(i,px,py,pz);
+ for(let i=0;i<n;i++){const L=H.L[i],bx=H.b[i*3],by=H.b[i*3+1],bz=H.b[i*3+2],st=H.st[i];let r=1+(L<0.3?L*0.3:0.09+(L-0.3)*0.28)*(H.curly&&L>0.3?1.18:1);let px=bx*r,py=by*r,pz=bz*r;if(st>0){if(H.kind==='fringe'){py-=st*L*0.05;pz+=st*L*0.3}else{py+=st*L*0.22;pz+=st*L*0.14}}P.setXYZ(i,px,py,pz);H.hm[i]=H.k[i]&&L>0.002?Math.min(1,0.25+L*2.5):0;
   if(L<=0.002||!H.k[i]){t.copy(sk)}else{t.copy(hc).lerp(dc,H.dy[i]);if(L<0.32){const q=L/0.32,cov=0.25+0.72*Math.sqrt(q);SHADOW.copy(t).multiplyScalar(0.25).lerp(STUB,0.6);t.copy(sk).lerp(SHADOW,cov)}else{const q=Math.min(1,(L-0.32)/0.25);SHADOW.copy(t).multiplyScalar(0.3).lerp(STUB,0.35).lerp(sk,0.1);t.lerp(SHADOW,0.55*(1-q))}if(L<0.012)t.lerp(sk,0.55);t.multiplyScalar(1+(H.nz[i]-1)*Math.min(1,L*6))}
   if(gd&&H.band[i]&&((i%(H.ws+1))>>1)%2===0)t.lerp(wh,0.4);C.setXYZ(i,t.r,t.g,t.b)}
- P.needsUpdate=true;C.needsUpdate=true;H.geo.computeVertexNormals();H.geo.computeBoundingSphere()}
+ P.needsUpdate=true;C.needsUpdate=true;if(H.geo.attributes.hm)H.geo.attributes.hm.needsUpdate=true;H.geo.computeVertexNormals();H.geo.computeBoundingSphere()}
 function cutScore(H){const tol=0.02+0.008*toolLv('clip'),Z={};for(let i=0;i<H.n;i++){const z=H.zone[i];if(!z)continue;const L=H.L[i],lo=H.lo[i],hi=H.hi[i],tl=z==='top'?tol+0.07:tol,err=L>hi?L-hi:L<lo?(lo-L)*1.6:0,s=Math.max(0,Math.min(1,1-Math.max(0,err-tl)/0.2)),w=H.w[i];
   (Z[z]=Z[z]||[0,0,0]);Z[z][0]+=s*w;Z[z][1]+=w;Z[z][2]+=(L>hi?L-hi:L<lo?L-lo:0)*w}
- if(H.kind==='style'||H.kind==='dye'){const k=H.kind==='style'?'style':'dye';let a=0,m=0;for(let i=0;i<H.n;i++)if(H.zone[i]==='top'){a+=(k==='style'?Math.min(1,H.st[i]):H.dy[i])*H.w[i];m+=H.w[i]}Z[k]=[a,m,0]}
+ if(H.kind==='style'||H.kind==='dye'||H.kind==='fringe'){const k=H.kind;let a=0,m=0;for(let i=0;i<H.n;i++)if(H.zone[i]==='top'&&(k!=='fringe'||H.b[i*3+2]>-0.25)){a+=(k==='dye'?H.dy[i]:Math.min(1,H.st[i]))*H.w[i];m+=H.w[i]}Z[k]=[a,m,0]}
  const tb=H.bits.length;if(H.bitsMade>12){const left=H.bits.filter(b=>b.stuck).length;const W=Object.values(Z).reduce((a,z)=>a+z[1],0)*0.08;Z.clean=[W*Math.max(0,1-left/25),W,0]}
- let a=0,n=0;const zs=Object.entries(Z).map(([k,[s,m,e]])=>{a+=s;n+=m;return[k,m?s/m:0,m?(e||0)/m:0]});return{acc:n?a/n:0,zs}}
+ let pw=0,tw=0;for(let i=0;i<H.n;i++){const z=H.zone[i];if(!z||z==='base'||z==='neck'||z==='cheek')continue;tw+=H.w[i];if(H.L[i]<H.lo[i]-0.12)pw+=H.w[i]}const frac=tw?pw/tw:0;
+ let a=0,n=0;const zs=Object.entries(Z).map(([k,[s,m,e]])=>{a+=s;n+=m;return[k,m?s/m:0,m?(e||0)/m:0]});let acc=n?a/n:0;if(frac>0.004){acc*=Math.max(0.18,1-frac*14);zs.unshift(['patch',0,-1])}return{acc,zs}}
 // 3D tools
 function toolMesh(){const M={},mt=(c,r=.4,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m}),chrome=mt('#e8ebee',.15,1);
  const rb=(w,h,d,r,m,y,p)=>{const o=new THREE.Mesh(new RoundedBoxGeometry(w,h,d,2,r),m);o.position.y=y;p.add(o);return o};
@@ -1723,30 +1750,35 @@ function bitsTick(dt){const c=CUTG&&CUTG.c;if(!BITS)return;if(!c||!c.hair3){BITS
  H.bits.forEach(b=>{if(!b.stuck){b.v.y-=2.2*dt;b.p.addScaledVector(b.v,dt);b.r.x+=dt*4;if(b.p.y<=b.stopY){b.p.y=b.stopY;b.stuck=true}}BQ.setFromEuler(b.r);BM.compose(b.p,BQ,BS);BITS.setMatrixAt(n,BM);BITS.setColorAt(n,b.col);n++});
  BITS.count=n;BITS.instanceMatrix.needsUpdate=true;if(BITS.instanceColor)BITS.instanceColor.needsUpdate=true}
 function openCut(c){if(CUTG)return;if(!c.hair3)c.hair3=makeHair3(c);if(!c.hair)c.hair=makeHair2D(c);buildCutHead(c);if(!TM)TM=toolMesh();bitsMesh();
- CUTG={c,H:c.hair3,tool:'clip',guard:c.sv.kind==='buzz'?2:c.sv.kind==='beard'||c.sv.kind==='dye'?4:0,size:1,blend:false,hair:'#'+c.mesh.userData.hairM.color.getHexString(),skin:'#'+c.cutHead.skin.getHexString(),down:false,guide:true,t0:performance.now(),acc:0,yaw:-1.75,pitch:0.22,dist:0.6,orbit:null,hit:null};
+ CUTG={c,H:c.hair3,tool:'clip',guard:{buzz:2,beard:4,dye:4,taper:6,burst:0}[c.sv.kind]??0,assist:true,assistUsed:false,cy:-1.75,cp:0.22,cd:0.6,ptrs:new Map(),size:1,blend:false,hair:'#'+c.mesh.userData.hairM.color.getHexString(),skin:'#'+c.cutHead.skin.getHexString(),down:false,guide:true,t0:performance.now(),acc:0,yaw:-1.75,pitch:0.22,dist:0.6,orbit:null,hit:null};
  c.hair3.dirty=true;{const stn=c.station;if(stn&&stn.L){CUTG.lt0=stn.L.intensity;stn.L.intensity*=0.35;CUTG.stn=stn}}camera.near=0.02;camera.updateProjectionMatrix();player.visible=false;document.body.classList.add('cutting');$('cutg').classList.add('on');buildCutUI();sfx.click();cutLoop()}
 function buildCutUI(){const g=CUTG,k=g.H.kind,price=priceOf(g.c.sv)*(g.c.vip?6:1);$('cgsv').textContent=g.c.sv.name;$('cgwho').innerHTML=(g.c.vip?`⭐ ${esc(g.c.vip)} · `:'')+'Pays '+fmt(price)+' + skill tip';
- const tools=['clip','trim','razor','sc','sponge'].concat(k==='style'?['comb']:k==='dye'?['dye']:[]);const nm={clip:'Clippers',trim:'Trimmer',razor:'Razor',sc:'Scissors',sponge:'Sponge',comb:'Comb',dye:'Dye'};
+ const tools=['clip','trim','razor','sc','sponge'].concat(k==='style'||k==='fringe'?['comb']:k==='dye'?['dye']:[]);const nm={clip:'Clippers',trim:'Trimmer',razor:'Razor',sc:'Scissors',sponge:'Sponge',comb:'Comb',dye:'Dye'};
  $('cgtools').innerHTML=tools.map((t,i)=>`<button data-t="${t}" class="${g.tool===t?'on':''}"><i>${i+1}</i>${ICON[t]||ICON.clip}<span>${nm[t]}</span></button>`).join('');
  const lv=toolLv('clip');$('cgguards').innerHTML=GUARDS.map(([n],i)=>(i===1||i===3)&&lv<1?'':`<button data-g="${i}" class="${g.guard===i?'on':''}">${n}</button>`).join('');$('cgguards').style.visibility=g.tool==='clip'?'visible':'hidden';
- $('cgblend').classList.toggle('on',g.blend);$('cgshoptx').textContent='Tools';drawRef()}
+ $('cgblend').classList.toggle('on',g.blend);$('cgassist').classList.toggle('on',g.assist);$('cgshoptx').textContent='Tools';drawRef()}
 function drawRef(){const cv=$('cgref'),x=cv.getContext('2d'),g=CUTG;x.clearRect(0,0,cv.width,cv.height);drawHead(x,g,g.c.hair,cv.width*0.3,cv.width*0.45,cv.height*0.42,true)}
-function brushR(){const g=CUTG,t=g.tool;return (t==='clip'?toolT('clip').r:t==='trim'?0.07:t==='razor'?toolT('razor').r:t==='sc'?toolT('sc').r:t==='sponge'?0.3:0.2)*g.size}
+function brushR(){const g=CUTG,t=g.tool;return (t==='clip'?toolT('clip').r:t==='trim'?toolT('trim').r:t==='razor'?toolT('razor').r:t==='sc'?toolT('sc').r:t==='sponge'?0.3:0.2)*g.size}
 function headHit(cx,cy){const g=CUTG;HV.set(cx/innerWidth*2-1,-(cy/innerHeight)*2+1,0.5);RAYC.setFromCamera(HV,camera);const h=RAYC.intersectObject(g.c.cutHead.mesh,false)[0];return h||null}
 function applyTool3(hit,w=0.3){const g=CUTG,H=g.H,t=g.tool,lp=g.c.cutHead.g.worldToLocal(hit.point.clone());const r=brushR(),cr=Math.cos(r);HV2.copy(lp).normalize();const dx=HV2.x,dy=HV2.y,dz=HV2.z;let changed=0;
  if(t==='sponge')return;const nb=[];
  for(let i=0;i<H.n;i++){const k=H.k[i];if(!k)continue;const d=H.b[i*3]*dx+H.b[i*3+1]*dy+H.b[i*3+2]*dz;if(d<cr)continue;const f=1-Math.acos(Math.min(1,d))/r,old=H.L[i];
-  if(t==='clip'){H.L[i]=Math.min(H.L[i],GUARDS[g.guard][1]);if(g.blend)nb.push(i)}
-  else if(t==='trim'){H.L[i]=Math.min(H.L[i],0.02)}
-  else if(t==='razor'){H.L[i]=0}
-  else if(t==='sc'){if(H.L[i]>0.27)H.L[i]=Math.max(0.27,H.L[i]-toolT('sc').cut*w*(0.5+0.5*f))}
-  else if(t==='comb'){if(H.L[i]>=0.36&&H.v[i]>0.55)H.st[i]=Math.min(1,H.st[i]+0.45*w)}
+  const soft=Math.min(1,f/0.35),as=g.assist&&H.zone[i]&&k===1,floor=as?H.lo[i]:0;if(g.assist&&H.zone[i])g.assistUsed=true;
+  if(t==='clip'){const nl=Math.max(Math.min(H.L[i],GUARDS[g.guard][1]),Math.min(H.L[i],floor));H.L[i]=H.L[i]-(H.L[i]-nl)*soft;if(g.blend)nb.push(i)}
+  else if(t==='trim'){const nl=Math.max(Math.min(H.L[i],0.02),Math.min(H.L[i],floor));H.L[i]=H.L[i]-(H.L[i]-nl)*Math.min(1,soft*1.5)}
+  else if(t==='razor'){if(!as||H.lo[i]<=0.001||k!==1)H.L[i]=as?0:H.L[i]*(1-Math.min(1,soft*1.6))}
+  else if(t==='sc'){if(H.L[i]>0.27)H.L[i]=Math.max(as?Math.max(0.27,H.lo[i]):0.27,H.L[i]-toolT('sc').cut*w*(0.5+0.5*f))}
+  else if(t==='comb'){if(H.L[i]>=0.3&&H.v[i]>0.5)H.st[i]=Math.min(1,H.st[i]+0.45*w)}
   else if(t==='dye'){if(H.L[i]>0.04)H.dy[i]=Math.min(1,H.dy[i]+0.6*w)}
   if(H.L[i]<old-0.01){changed++;if(Math.random()<0.05){HV.set(H.b[i*3]*(1+old*0.3),H.b[i*3+1]*(1+old*0.3),H.b[i*3+2]*(1+old*0.3));spawnBit(g.c,g.c.cutHead.g.localToWorld(HV.clone()))}}}
  if(nb.length){const W1=H.ws+1;nb.forEach(i=>{const ix=i%W1,iy=(i/W1)|0;let s=0,m=0;for(const[a,b2]of[[1,0],[-1,0],[0,1],[0,-1]]){const j=(iy+b2)*W1+((ix+a+W1)%W1);if(j>=0&&j<H.n&&H.k[j]){s+=H.L[j];m++}}if(m)H.L[i]=Math.min(H.L[i],(H.L[i]+s/m)/2+0.01)})}
  if(changed||t==='comb'||t==='dye')H.dirty=true;if(changed&&t==='sc'&&Math.random()<0.4)sfx.snip&&sfx.snip();if(changed&&(t==='razor'||t==='trim')&&Math.random()<0.25)sfx.sweep&&sfx.sweep()}
 function sponge(cx,cy){const g=CUTG,H=g.H;let rm=0;H.bits=H.bits.filter(b=>{if(!b.stuck)return true;HV.copy(b.p).project(camera);const sx=(HV.x+1)/2*innerWidth,sy=(1-HV.y)/2*innerHeight;if(Math.hypot(sx-cx,sy-cy)<55*g.size){rm++;return false}return true});if(rm&&Math.random()<0.5)sfx.sweep&&sfx.sweep()}
-function cutPtr(e){const g=CUTG;if(!g)return;const off=e.pointerType==='touch'?34:0,x=e.clientX,y=e.clientY-off;
+function cutPtr(e){const g=CUTG;if(!g)return;if(e.target.closest&&e.target.closest('.cgviews'))return;const off=e.pointerType==='touch'?34:0,x=e.clientX,y=e.clientY-off;
+ if(e.type==='pointerdown')g.ptrs.set(e.pointerId,[e.clientX,e.clientY]);else if(e.type==='pointermove'&&g.ptrs.has(e.pointerId))g.ptrs.set(e.pointerId,[e.clientX,e.clientY]);else if(e.type!=='pointermove')g.ptrs.delete(e.pointerId);
+ if(g.ptrs.size>=2){const[a,b]=[...g.ptrs.values()],dd=Math.hypot(a[0]-b[0],a[1]-b[1]),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;if(g.down&&g.H.undo.length&&g.pinchUndo!==true){}g.down=false;g.last=null;g.orbit=null;g.hitXY=null;
+  if(g.pinch){g.dist*=g.pinch[0]/Math.max(20,dd);g.yaw-=(mx-g.pinch[1])*0.008;g.pitch=Math.max(-0.35,Math.min(1.25,g.pitch+(my-g.pinch[2])*0.005))}g.pinch=[dd,mx,my];e.preventDefault();return}
+ if(e.type!=='pointermove'&&g.ptrs.size<2)g.pinch=null;if(g.pinch&&e.type==='pointermove')return;
  if(e.type==='pointerdown'){const h=headHit(x,y);$('cgwrap').setPointerCapture&&$('cgwrap').setPointerCapture(e.pointerId);
   if(g.tool==='sponge'){g.down=true;g.hitXY=[x,y];sponge(x,y)}
   else if(h){g.down=true;g.undo=1;H_undo(g.H);g.hit=h;g.last=[x,y];applyTool3(h)}else{g.orbit=[e.clientX,e.clientY]}}
@@ -1755,17 +1787,18 @@ function cutPtr(e){const g=CUTG;if(!g)return;const off=e.pointerType==='touch'?3
   else if(g.down&&g.last){const d=Math.hypot(x-g.last[0],y-g.last[1]),n=Math.max(1,Math.ceil(d/6));for(let i=1;i<=n;i++){const h=headHit(g.last[0]+(x-g.last[0])*i/n,g.last[1]+(y-g.last[1])*i/n);if(h){g.hit=h;applyTool3(h,(d/n)/90/brushR()*0.5)}}g.last=[x,y]}}
  else{g.down=false;g.last=null;g.orbit=null;if(e.pointerType==='touch'){g.hitXY=null}}e.preventDefault()}
 function H_undo(H){H.undo.push([H.L.slice(),H.st.slice(),H.dy.slice()]);if(H.undo.length>15)H.undo.shift()}
-function cutCamTick(dt){const g=CUTG;if(!g)return;const hw=g.c.cutHead.g.getWorldPosition(HV2),a=g.c.mesh.rotation.y+g.yaw;
- camera.position.set(hw.x+Math.sin(a)*Math.cos(g.pitch)*g.dist,hw.y+Math.sin(g.pitch)*g.dist+0.02,hw.z+Math.cos(a)*Math.cos(g.pitch)*g.dist);camera.lookAt(hw.x,hw.y+0.02,hw.z);camera.updateMatrixWorld();
+function cutCamTick(dt){const g=CUTG;if(!g)return;const sk=1-Math.exp(-dt*10);g.dist=Math.max(0.3,Math.min(1.0,g.dist));g.cy+=(g.yaw-g.cy)*sk;g.cp+=(g.pitch-g.cp)*sk;g.cd+=(g.dist-g.cd)*sk;if(g.down&&g.tool!=='sponge'&&TM){const m=TM.M[g.tool];if(m)m.position.addScalar(0)}
+ const hw=g.c.cutHead.g.getWorldPosition(HV2),a=g.c.mesh.rotation.y+g.cy;
+ camera.position.set(hw.x+Math.sin(a)*Math.cos(g.cp)*g.cd,hw.y+Math.sin(g.cp)*g.cd+0.02,hw.z+Math.cos(a)*Math.cos(g.cp)*g.cd);camera.lookAt(hw.x,hw.y+0.02,hw.z);camera.updateMatrixWorld();
  {// hide anything between the camera and the head (chair back, mirror, people)
   if(!g.occ){g.occ=[];g.hid=new Set();const hp=hw.clone();scene.traverse(o=>{if(!o.isMesh||!o.visible||o===g.c.cutHead.mesh)return;let p=o.parent;while(p){if(p===g.c.cutHead.g||p===TM.all)return;p=p.parent}if(!o.geometry.boundingSphere)o.geometry.computeBoundingSphere();const c=o.geometry.boundingSphere.center.clone().applyMatrix4(o.matrixWorld);if(c.distanceTo(hp)<1.4+o.geometry.boundingSphere.radius*0.5)g.occ.push(o)})}
-  const k=g.yaw.toFixed(2)+g.pitch.toFixed(2);if(k!==g.occK){g.occK=k;g.hid.forEach(o=>o.visible=true);g.hid.clear();const d=camera.position.clone().sub(hw),len=d.length();RAYC.set(hw.clone(),d.normalize());RAYC.far=len;RAYC.near=0.09;
+  const k=g.cy.toFixed(1)+g.cp.toFixed(1)+g.cd.toFixed(1);if(k!==g.occK){g.occK=k;g.hid.forEach(o=>o.visible=true);g.hid.clear();const d=camera.position.clone().sub(hw),len=d.length();RAYC.set(hw.clone(),d.normalize());RAYC.far=len;RAYC.near=0.09;
    const vis=g.occ.filter(o=>o.visible);RAYC.intersectObjects(vis,false).forEach(h=>{let o=h.object;if(g.c.mesh===o||isChild(o,g.c.mesh))return;o.visible=false;g.hid.add(o)});RAYC.near=0;RAYC.far=Infinity}}
  updHead(g.c);bitsTick(dt);
  // tool + ring follow the finger
  Object.values(TM.M).forEach(m=>m.visible=false);TM.ring.visible=false;
  if(g.hitXY&&g.tool!=='sponge'){const h=headHit(g.hitXY[0],g.hitXY[1]);if(h){const n=h.face.normal.clone().transformDirection(g.c.cutHead.mesh.matrixWorld).normalize(),m=TM.M[g.tool];
-   if(m){m.visible=true;m.position.copy(h.point).addScaledVector(n,0.004);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),n);m.rotateY(0.6)}
+   if(m){m.visible=true;m.position.copy(h.point).addScaledVector(n,0.004);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),n);m.rotateY(0.6);if(g.down&&(g.tool==='clip'||g.tool==='trim')){const j=performance.now()*0.09;m.position.x+=Math.sin(j)*0.0008;m.position.y+=Math.cos(j*1.3)*0.0008;m.rotateZ(Math.sin(j*0.7)*0.03)}}
    const rw=brushR()*0.115;TM.ring.visible=true;TM.ring.position.copy(h.point).addScaledVector(n,0.006);TM.ring.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),n);TM.ring.scale.setScalar(rw);TM.ring.material.color.set(g.tool==='razor'||g.tool==='trim'?'#8ad8ff':g.tool==='sc'?'#ff9a9a':'#ffd36a')}}
  else if(g.hitXY&&g.tool==='sponge'){HV.set(g.hitXY[0]/innerWidth*2-1,-(g.hitXY[1]/innerHeight)*2+1,0.5).unproject(camera);const dir=HV.sub(camera.position).normalize();TM.M.sponge.visible=true;TM.M.sponge.position.copy(camera.position).addScaledVector(dir,g.dist*0.8);TM.M.sponge.quaternion.copy(camera.quaternion)}}
 function cutLoop(){const g=CUTG;if(!g)return;g.ac=(g.ac||0)+1;if(g.ac%8===0){const sc=cutScore(g.H);g.acc=sc.acc;$('cgacc').textContent=Math.round(sc.acc*100)+'%';$('cgacc').style.color=sc.acc>=0.9?'#5fd38d':sc.acc>=0.7?'#ffd36a':'#f2efe9';
@@ -1775,17 +1808,17 @@ function isChild(o,p){while(o){if(o===p)return true;o=o.parent}return false}
 function closeCut(){if(!CUTG)return;if(CUTG.stn&&CUTG.lt0!=null)CUTG.stn.L.intensity=CUTG.lt0;if(CUTG.hid)CUTG.hid.forEach(o=>o.visible=true);CUT_BLOCK=CUTG.c;CUTG.c.hair3.dirty=true;const c=CUTG.c;CUTG=null;updHead(c);if(TM){Object.values(TM.M).forEach(m=>m.visible=false);TM.ring.visible=false}if(BITS)BITS.count=0;camera.near=0.1;camera.updateProjectionMatrix();player.visible=true;
  $('cutg').classList.remove('on');$('cgres').classList.remove('on');document.body.classList.remove('cutting');sfx.buzz(0)}
 function finishManual(){const g=CUTG;if(!g)return;const sc=cutScore(g.H),acc=sc.acc,c=g.c,base=priceOf(c.sv)*(c.vip?6:1),stars=acc>=0.95?5:acc>=0.85?4:acc>=0.7?3:acc>=0.5?2:1;
- const skill=Math.round(base*0.9*Math.pow(acc,3)*toolTip()*(perk(1)?1.25:1)),secs=Math.round((performance.now()-g.t0)/1000);
+ const skill=Math.round(base*0.9*Math.pow(acc,3)*toolTip()*(perk(1)?1.25:1)*(g.assistUsed?0.8:1)),secs=Math.round((performance.now()-g.t0)/1000);
  const msg=stars===5?['PERFECT CUT! 🔥','Absolutely flawless!','Barber Legend stuff!']:stars===4?['Great cut! 👌','Really clean work!']:stars===3?['Decent cut 🙂','Not bad at all']:stars===2?['Hmm… a bit patchy 😬','Could be better']:['Oh no… 😱','That needs fixing!'];
  $('cgres').innerHTML=`<div class="rcard"><div class="rst">${'★'.repeat(stars)}<i>${'★'.repeat(5-stars)}</i></div><h2>${pick(msg)}</h2><div class="racc">${Math.round(acc*100)}% match</div>
-  <div class="rrow"><span>Haircut price</span><b>${fmt(base)}</b></div><div class="rrow"><span>Skill tip</span><b style="color:#5fd38d">+${fmt(skill)}</b></div><div class="rrow"><span>Time</span><b>${secs}s</b></div>${acc<0.5?'<p>Tip: turn on the guide — razor at the bottom, then go up one guard at a time. Drag the background to turn the head.</p>':''}
+  <div class="rrow"><span>Haircut price</span><b>${fmt(base)}</b></div>${g.assistUsed?'<div class="rrow"><span>🎯 Assist was on</span><b>−20% tip</b></div>':''}<div class="rrow"><span>Skill tip</span><b style="color:#5fd38d">+${fmt(skill)}</b></div><div class="rrow"><span>Time</span><b>${secs}s</b></div>${acc<0.5?'<p>Tip: turn on the guide — razor at the bottom, then go up one guard at a time. Drag the background to turn the head.</p>':''}
   <button id="cgok">Collect ${fmt(base+skill)}</button></div>`;$('cgres').classList.add('on');stars>=4?sfx.ding():sfx.click();
- $('cgok').onclick=()=>{c.p=c.max*Math.max(0.05,acc);c.manualDone=true;c.manualStars=stars;if(skill>0){S.money+=skill;S.total+=skill;mission('earn',skill)}addXP(Math.round(acc*20));const st=ST();st.manual=(st.manual||0)+1;if(stars===5)st.perfect=(st.perfect||0)+1;
+ $('cgok').onclick=()=>{addRep((stars-3)*1.6,stars>=4?'great haircut':stars<=2?'bad haircut':'');c.p=c.max*Math.max(0.05,acc);c.manualDone=true;c.manualStars=stars;if(skill>0){S.money+=skill;S.total+=skill;mission('earn',skill)}addXP(Math.round(acc*20));const st=ST();st.manual=(st.manual||0)+1;if(stars===5)st.perfect=(st.perfect||0)+1;
   c.hair3.bits=[];setTimeout(()=>floatAt(c.mesh.position.clone().setY(2.5),(stars>=4?'⭐ ':'')+'Skill tip +'+fmt(skill)),350);closeCut();CUT_BLOCK=null;drawHud()}}
 function openToolShop(){const row=k=>{const T0=TOOLS[k],lv=toolLv(k),cur=T0.tiers[lv],nx=T0.tiers[lv+1];
   return `<div class="tsrow"><div class="tsic">${ICON[k]}</div><div class="tsx"><b>${cur.n}</b><small>${cur.d}</small><div class="tsdots">${T0.tiers.map((_,i)=>`<i class="${i<=lv?'on':''}"></i>`).join('')}</div>
   ${nx?`<button class="shopc tbuy" data-k="${k}" ${S.money<toolCost(k,lv+1)?'disabled':''}><b>Upgrade to ${nx.n} — ${fmt(toolCost(k,lv+1))}</b><span>${nx.d}</span></button>`:'<em>✓ Best tool owned</em>'}</div></div>`};
- modal('🧰 Tool Shop',`<p>Better tools make your own haircuts bigger, faster and more accurate — and customers tip more. Tools work in every shop.</p>${['clip','razor','sc'].map(row).join('')}<p style="font-size:12px;color:#a9a49a">You have <b style="color:#ffd36a">${fmt(S.money)}</b> · Tip bonus from tools: <b style="color:#5fd38d">+${Math.round((toolTip()-1)*100)}%</b></p>`,'Close')}
+ modal('🧰 Tool Shop',`<p>Better tools make your own haircuts bigger, faster and more accurate — and customers tip more. Tools work in every shop.</p>${['clip','trim','razor','sc'].map(row).join('')}<p style="font-size:12px;color:#a9a49a">You have <b style="color:#ffd36a">${fmt(S.money)}</b> · Tip bonus from tools: <b style="color:#5fd38d">+${Math.round((toolTip()-1)*100)}%</b></p>`,'Close')}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#opentools')){closeMenu();setTimeout(openToolShop,120)}});
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.tbuy');if(!b)return;const k=b.dataset.k,lv=toolLv(k),cost=toolCost(k,lv+1);if(S.money<cost)return;S.money-=cost;S.tools=S.tools||{};S.tools[k]=lv+1;save();drawHud();sfx.ding();toast(`🧰 New tool: <b>${TOOLS[k].tiers[lv+1].n}</b>`);openToolShop();if(CUTG)buildCutUI()});
 $('cgwrap').addEventListener('pointerdown',cutPtr);$('cgwrap').addEventListener('pointermove',cutPtr);$('cgwrap').addEventListener('pointerup',cutPtr);$('cgwrap').addEventListener('pointercancel',cutPtr);$('cgwrap').addEventListener('pointerleave',e=>{if(CUTG&&e.pointerType!=='touch')CUTG.hitXY=null});
@@ -1793,11 +1826,29 @@ $('cgtools').addEventListener('click',e=>{const b=e.target.closest('button');if(
 $('cgguards').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!CUTG)return;CUTG.guard=+b.dataset.g;buildCutUI();sfx.click()});
 $('cgdone').addEventListener('click',()=>finishManual());$('cgleave').addEventListener('click',()=>{closeCut();hint('Walk out of the circle and back in to carry on cutting.')});
 $('cgguide').addEventListener('click',()=>{if(CUTG){CUTG.guide=!CUTG.guide;CUTG.H.dirty=true;$('cgguide').classList.toggle('off',!CUTG.guide)}});$('cgshop').addEventListener('click',openToolShop);$('toolsbtn').addEventListener('click',openToolShop);
-$('cgrl').addEventListener('click',()=>{if(CUTG)CUTG.yaw+=0.8});$('cgrr').addEventListener('click',()=>{if(CUTG)CUTG.yaw-=0.8});
+$('cgrl').addEventListener('click',()=>{if(CUTG)CUTG.yaw+=0.8});$('cgwrap').addEventListener('wheel',e=>{if(!CUTG)return;CUTG.dist*=1+e.deltaY*0.001;e.preventDefault()},{passive:false});
+$('cgviews').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!CUTG)return;const g=CUTG,v=b.dataset.v;if(v==='zin')g.dist*=0.8;else if(v==='zout')g.dist*=1.25;else{const P={side:[-1.6,0.15],back:[Math.PI,0.2],side2:[1.6,0.15],top:[g.yaw,1.15],face:[0,0.05]}[v];if(P){let t=P[0];while(t-g.yaw>Math.PI)t-=2*Math.PI;while(g.yaw-t>Math.PI)t+=2*Math.PI;g.yaw=t;g.pitch=P[1]}}sfx.click()});
+$('cgassist').addEventListener('click',()=>{if(!CUTG)return;CUTG.assist=!CUTG.assist;$('cgassist').classList.toggle('on',CUTG.assist);toast(CUTG.assist?'🎯 Assist ON — you can\'t cut below the guide lines (tips −20%)':'🎯 Assist OFF — pro mode, full tips');sfx.click()});$('cgrr').addEventListener('click',()=>{if(CUTG)CUTG.yaw-=0.8});
 $('cgsm').addEventListener('click',()=>{if(CUTG){CUTG.size=Math.max(0.6,CUTG.size-0.15);toast('Brush size '+Math.round(CUTG.size*100)+'%')}});$('cgsp').addEventListener('click',()=>{if(CUTG){CUTG.size=Math.min(1.6,CUTG.size+0.15);toast('Brush size '+Math.round(CUTG.size*100)+'%')}});
 $('cgblend').addEventListener('click',()=>{if(CUTG){CUTG.blend=!CUTG.blend;$('cgblend').classList.toggle('on',CUTG.blend)}});
 $('cgundo').addEventListener('click',()=>{const g=CUTG;if(!g)return;const u=g.H.undo.pop();if(!u){toast('Nothing to undo');return}g.H.L.set(u[0]);g.H.st.set(u[1]);g.H.dy.set(u[2]);g.H.dirty=true;sfx.click()});
 addEventListener('keydown',e=>{const g=CUTG;if(!g)return;const k=e.key.toLowerCase();if(k==='q')g.guard=Math.max(0,g.guard-1);else if(k==='e')g.guard=Math.min(GUARDS.length-1,g.guard+1);else if(k==='z')g.size=Math.max(0.6,g.size-0.15);else if(k==='c')g.size=Math.min(1.6,g.size+0.15);else if(k==='f')g.blend=!g.blend;else if(k==='u')$('cgundo').click();else if(k==='a')g.yaw+=0.3;else if(k==='d')g.yaw-=0.3;else if(/^[1-7]$/.test(k)){const b=$('cgtools').querySelectorAll('button')[+k-1];if(b)b.click();return}else return;buildCutUI()});
+// ======================= getting customers: flyers outside + reputation/buzz info =======================
+const FLY=V(3.4,-8.3),V3=(x,y,z)=>new THREE.Vector3(x,y,z);{const r=new THREE.Mesh(new THREE.TorusGeometry(0.62,0.05,8,40),new THREE.MeshBasicMaterial({color:'#ffd23a',transparent:true,opacity:.85}));r.rotation.x=-Math.PI/2;r.position.set(FLY.x,0.04,FLY.z);scene.add(r);
+ const d=new THREE.Mesh(new THREE.CircleGeometry(0.6,32),new THREE.MeshBasicMaterial({color:'#ffd23a',transparent:true,opacity:.18}));d.rotation.x=-Math.PI/2;d.position.set(FLY.x,0.035,FLY.z);scene.add(d);
+ const st=new THREE.Group();st.position.set(FLY.x+0.75,0,FLY.z+0.25);scene.add(st);C(0.02,0.02,0.75,MAT.black,0,0.37,0,st,6);B(0.34,0.24,0.06,mat('#f2efe9',.6),0,0.82,0,st,0.01);B(0.3,0.03,0.04,mat('#ffd23a',.5),0,0.97,0.01,st,0.005)}
+const flyLbl=label('order','📄 Hand out flyers');let flyT=0;
+function flyTick(dt,P,moving){const d=Math.hypot(P.x-FLY.x,P.z-FLY.z);place(flyLbl,V3(FLY.x,2.0,FLY.z));flyLbl.style.opacity=d<10?1:0;
+ if(d<0.75&&!moving&&!CUTG){flyT+=dt;player.userData.cut=1;if(flyT>1.6){flyT=0;const cap=70;if((S.hype||0)<cap){addHype(1.6);if(Math.random()<0.35)floatAt(V3(FLY.x,2.2,FLY.z),'+Buzz 🔥')}
+   if(Math.random()<0.1&&customers.filter(c=>c.state!=='exit').length<WSEATS.length+STAND.length+STATIONS.length){spawn();floatAt(V3(FLY.x,2.4,FLY.z),'Someone took a flyer! 🙋')}}
+  hint('Handing out flyers… stay here to build buzz and bring people in.');return true}flyT=0;return false}
+function openRep(){const r=Math.round(S.rep||0),h=Math.round(S.hype||0),st=Math.min(5,Math.max(1,Math.round(r/20+0.5)));
+ modal('⭐ Reputation & 🔥 Buzz',`<p>Customers don't just walk in — you have to <b>earn them</b>.</p>
+ <div class="rbar"><span>⭐ Reputation <b>${r}/100</b> ${'★'.repeat(st)}</span><i><u style="width:${r}%"></u></i></div><p style="font-size:12px;color:#a9a49a;margin-top:2px">Goes up with great haircuts (4–5 stars) and good reviews. Goes down with bad cuts, bald patches and people walking out. Builds slowly but lasts.</p>
+ <div class="rbar"><span>🔥 Buzz <b>${h}%</b></span><i><u style="width:${h}%;background:linear-gradient(90deg,#ff7a3a,#ffd23a)"></u></i></div><p style="font-size:12px;color:#a9a49a;margin-top:2px">How much people are talking about you right now. It <b>fades over time</b>, so keep it up:</p>
+ <ul style="font-size:13px;line-height:1.5;margin:4px 0 8px;padding-left:18px"><li>📱 <b>Post on SnapCuts</b> — the best way to get busy</li><li>📄 <b>Hand out flyers</b> — stand in the yellow circle outside your shop</li><li>📣 Flyers, ads and a greeter (Upgrades) keep people coming</li></ul>
+ <p style="font-size:12px;color:#a9a49a">No buzz + low reputation = an empty shop.</p>`,'Got it')}
+$('reprow').addEventListener('click',openRep);
 /* ======================= main loop ======================= */
 function resize(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);composer.setPixelRatio(PR);composer.setSize(w,h);camera.aspect=w/h;camera.fov=camera.aspect<1?66:52;camera.updateProjectionMatrix();if(!resize.done){cam.dist=cam.tDist=camera.aspect<1?6.5:5.6;resize.done=1}}
 addEventListener('resize',resize);resize();
@@ -1834,8 +1885,8 @@ function tick(now){{const rn=performance.now();if(!document.hidden)ST().play+=Ma
   if(c.sv.kind==='dye'){if(!c.dyeM&&u.mop){c.dyeM=u.hairM.clone();c.dyeFrom=u.hairM.color.clone();c.dyeTo=new THREE.Color(pick(['#2f7de1','#f2d24a','#e64aa0','#eeeeee','#3fc46b','#c0392b','#8e44ad']));u.mop.forEach(m=>m.material=c.dyeM);if(u.short)u.short.material=c.dyeM}if(c.dyeM)c.dyeM.color.copy(c.dyeFrom).lerp(c.dyeTo,p);if(u.mop)u.mop.forEach(m=>m.scale.setScalar(Math.max(0.7,1-p*0.3)))}
   else if(u.mop)u.mop.forEach(m=>m.scale.setScalar(Math.max(0.01,1-p*0.95)));if(c.sv.kind==='style'&&p>0.8&&!u.quiff&&u.short){u.quiff=mesh(G.mop,u.hairM,c.mesh,0,1.75,0.04);u.quiff.scale.set(0.62,0.5,0.55);u.quiff.rotation.x=-0.35}if(u.beard&&(c.sv.kind==='beard'||c.sv.kind==='style'))u.beard.scale.set(1,Math.max(0.35,1-p*0.65),Math.max(0.5,1-p*0.5));
   if(c.sv.kind==='buzz'&&u.short)u.short.scale.setScalar(1-p*0.03);if(Math.random()<dt*18){snip(c.mesh.position.clone().setY(1.42),c.dyeM||u.hairM);if(Math.random()<.25)snip(c.mesh.position.clone().setY(1.5),c.dyeM||u.hairM)}
-  if(c.prog>=1){if(who==='barber'&&!c.hair3&&['fade','style','buzz'].includes(c.sv.kind)){try{const H=c.hair3=makeHair3(c,48,40);for(let i=0;i<H.n;i++)if(H.T[i]>=0&&H.zone[i]){H.L[i]=H.T[i];if(c.sv.kind==='style'&&H.zone[i]==='top')H.st[i]=1}buildCutHead(c);H.dirty=true;updHead(c)}catch(e){}}const r=finishCut(c);if(who==='player')hint(r.tip?`Lovely cut! ${fmt(r.base)} + ${fmt(r.tip)} tip.`:'Done — paid in full.');leave(c,true);drawHud();save()}};
- if(!cutting&&!CUTG)CUT_BLOCK=null;if(cutting&&!CUTG&&cutting!==CUT_BLOCK&&!cutting.manualDone&&!TUT)openCut(cutting);if(CUTG){cutting=CUTG.c;player.userData.cut=1}
+  if(c.prog>=1){if(who==='barber')addRep(0.25);if(who==='barber'&&!c.hair3&&['fade','style','buzz','taper','burst','fringe'].includes(c.sv.kind)){try{const H=c.hair3=makeHair3(c,48,40);for(let i=0;i<H.n;i++)if(H.T[i]>=0&&H.zone[i]){H.L[i]=H.T[i];if((c.sv.kind==='style'||c.sv.kind==='fringe')&&H.zone[i]==='top')H.st[i]=1}buildCutHead(c);H.dirty=true;updHead(c)}catch(e){}}const r=finishCut(c);if(who==='player')hint(r.tip?`Lovely cut! ${fmt(r.base)} + ${fmt(r.tip)} tip.`:'Done — paid in full.');leave(c,true);drawHud();save()}};
+ if(!cutting)flyTick(dt,P,moving);if(!cutting&&!CUTG)CUT_BLOCK=null;if(cutting&&!CUTG&&cutting!==CUT_BLOCK&&!cutting.manualDone&&!TUT)openCut(cutting);if(CUTG){cutting=CUTG.c;player.userData.cut=1}
  customers.forEach(c=>{if(c.manualDone&&c.state==='chair'){c.manualDone=false;c.prog=1;doCut(c,0,'player')}});
  sfx.buzz(CUTG?(CUTG.down&&(CUTG.tool==='clip'||CUTG.tool==='trim')?0.25:0):STATIONS.some(st=>st.cust&&st.cust.state==='chair'&&BARBERS.some(b=>b.station===st.i&&b.mesh.userData.cut))?0.06:0);if(cutting&&cutting===CUT_BLOCK&&!CUTG)hint('Walk out of the circle and back in to open the haircut again.')
  walkersTick(dt);BARBERS.forEach(b=>{const st=STATIONS[b.station];if(!st)return;const m=b.mesh;if(walkTo(m,V(ZONE_X+0.15,st.z+0.1),3,dt)){turnTo(m,-Math.PI/2,dt);const c=st.cust;m.userData.cut=c&&c.state==='chair'&&cutting!==c?1:0;animate(m,dt,false);if(m.userData.cut)doCut(c,barberSpeed()*cutSpeed(),'barber')}});
@@ -1850,7 +1901,8 @@ function tick(now){{const rn=performance.now();if(!document.hidden)ST().play+=Ma
   const wantsCoffee=customers.some(c=>c.coffee&&!c.gotCoffee&&c.el);
   if(waitingInChair)hint(`A customer is waiting in chair ${waitingInChair.i+1} — stand on the blue circle behind it.`);else if(carryCoffee)hint('Take the coffee to a customer who wants one.');else if(wantsCoffee)hint('A customer wants a coffee — make one at the coffee bar (brown circle).');else if(CLEAN<.7)hint('The floor is covered in hair — walk over it to sweep up.');else if((S.wc??1)<.5)hint('The toilet is dirty — stand on the green circle by the toilet door to clean it, or hire a toilet cleaner.');else if(stock<.5)hint('Shelves are running low — restock them at the gold circle by the shelves.');else if(next)hint(`You can afford ${split(next.name)[0]} — open Upgrades on the right.`);else hint('Wait for a customer to sit down, then cut their hair.')}
  /* customers */
- const P_=pop(),cap=WSEATS.length+STAND.length+STATIONS.length;spawnIn-=dt;if(spawnIn<=0){if(customers.filter(c=>c.state!=='exit').length<cap)spawn();spawnIn=rnd(6,9)/(1+P_*0.2)/(Date.now()<boost.until?boost.mult:1)/(EV&&EV.id==='rush'?2.2:1)}
+ const P_=pop(),cap=WSEATS.length+STAND.length+STATIONS.length;spawnIn-=dt;if(spawnIn<=0){if(customers.filter(c=>c.state!=='exit').length<cap)spawn();spawnIn=rnd(8,11)/draw()/(EV&&EV.id==='rush'?2.2:1)}
+ S.hype=Math.max(0,(S.hype||0)-dt*0.07);quietT-=dt;hudT-=dt;if(hudT<=0){hudT=1.5;drawHud()}if(quietT<=0&&!CUTG&&!TUT){quietT=40;if((S.hype||0)<12&&customers.filter(c=>c.state!=='exit').length<2)hint('It\'s quiet… post on 📱 SnapCuts or hand out flyers outside (yellow circle) to bring customers in!')}
  STATIONS.forEach(st=>{if(!st.cust){const ok=c=>c.state==='wait'||c.state==='toWait',w=customers.find(c=>c.vip&&ok(c))||customers.find(ok);if(w)seatInChair(w,st)}});
  for(const c of customers){const m=c.mesh;
   if(c.state==='enter'&&!c.rang&&c.mesh.position.z>-6.4){c.rang=true;sfx.bell()}
