@@ -122,6 +122,7 @@ body.tutting .hint,body.tutting .toast{display:none!important}
 .cgmore button span{font:700 11px Inter,sans-serif;color:#cfc9be}
 .cgmore button.on{background:#5fd38d22;border-color:#5fd38d}.cgmore button.on span{color:#5fd38d}
 .cgmore button.off{opacity:.5}
+.bubble{position:fixed;z-index:8;transform:translate(-50%,-100%);background:#fffdf7;color:#1a1408;font:700 15px Inter,sans-serif;padding:8px 13px;border-radius:14px;box-shadow:0 6px 18px #0006;white-space:nowrap;pointer-events:none;animation:bpop .3s ease-out}.bubble:after{content:'';position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-top-color:#fffdf7;border-bottom:0}@keyframes bpop{from{transform:translate(-50%,-80%) scale(.6);opacity:0}}
 .cgres{position:absolute;inset:0;z-index:3;pointer-events:auto;background:#000c;display:none;align-items:center;justify-content:center;padding:20px}.cgres.on{display:flex}
 .rcard{background:linear-gradient(160deg,#1c1f26,#101216);border:1px solid #ffffff22;border-radius:22px;padding:20px;width:min(340px,100%);text-align:center;animation:rpop .35s ease}@keyframes rpop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:scale(1)}}.rst{font-size:36px;color:#f5c542;letter-spacing:2px}.rst i{color:#ffffff30;font-style:normal}.rcard h2{margin:6px 0 2px;font:900 24px Inter,sans-serif}.racc{color:#ffd36a;font:800 16px Inter,sans-serif;margin-bottom:12px}.rrow{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #ffffff14;font-size:14px}.rcard p{font-size:12px;color:#a9a49a}.rcard button{margin-top:12px;width:100%;min-height:50px;border-radius:14px;border:0;background:linear-gradient(180deg,#ffd36a,#f0a83a);color:#1a1408;font:800 16px Inter,sans-serif;cursor:pointer}
 .tsrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #ffffff14;text-align:left}.tsic{width:42px;height:42px;border-radius:12px;background:#ffffff10;display:flex;align-items:center;justify-content:center;flex:none}.tsx{flex:1;min-width:0}.tsx b{display:block}.tsx small{color:#a9a49a;font-size:12px}.tsdots{display:flex;gap:4px;margin:6px 0}.tsdots i{width:18px;height:5px;border-radius:3px;background:#ffffff22}.tsdots i.on{background:#ffd36a}.tsx em{color:#5fd38d;font-style:normal;font-size:13px}.tbuy[disabled]{opacity:.45}
@@ -1024,7 +1025,7 @@ const SCM=mat('#eef1f4',.22,.55),SCH=mat('#151515',.4),BLADE=new THREE.BoxGeomet
 function giveTools(p){const ar=p.userData.arms,sc=new THREE.Group();sc.position.set(0,-0.3,0.02);sc.rotation.set(Math.PI,0,0.1);ar[1].el.add(sc);
  const bl=[1,-1].map(s=>{const pv=new THREE.Group();sc.add(pv);const b=new THREE.Mesh(BLADE,SCM);b.position.set(0,0.085,0);b.rotation.z=s*0.02;pv.add(b);const rg=new THREE.Mesh(RINGG,SCH);rg.position.set(s*0.03,-0.04,0);pv.add(rg);return pv});
  const cb=new THREE.Mesh(COMBG,SCH);cb.position.set(0,-0.31,0.04);cb.rotation.x=-1.2;ar[0].el.add(cb);p.userData.sc=bl;p.userData.tools=[sc,cb];sc.visible=cb.visible=false}
-const player=person({cap:'#1b1b1b',skin:'#e8b894',top:'#1c1d20',bottom:'#2a2c30',apron:'#6b4a2e',shoe:'#151515'});giveTools(player);
+const player=person({skin:'#e8b894',top:'#1c1d20',bottom:'#2a2c30',apron:'#6b4a2e',shoe:'#151515'});addHat(player);giveTools(player);
 player.position.set(-3.2,0,1.2);
 
 /* ======================= buildables ======================= */
@@ -1240,7 +1241,7 @@ const BUILD={chair2:()=>buildStation(1),chair3:()=>buildStation(2),chair4:()=>bu
 // the shop's look comes as standard: coffee bar, TV, neon, barber poles
 const popping=[];
 function doBuild(id,anim){const f=BUILD[id];if(!f)return;const o=f();if(anim&&o&&o.isObject3D&&o.position.lengthSq()>0){o.scale.setScalar(.01);popping.push({o,t:0})}}
-buildStation(0);leafyPlant(-7.3,-4.4,1.1);buildTV();buildPole();buildNeon();
+buildStation(0);buildTV();buildPole();buildNeon();
 ['chair2','chair3','chair4'].filter(has).forEach(id=>doBuild(id,false));RB.filter(id=>!id.startsWith('chair')).forEach(id=>doBuild(id,false));
 
 /* ======================= hair clippings ======================= */
@@ -1255,7 +1256,7 @@ if(S.rep==null){const t=S.stats,avg=t&&t.rc?t.rsum/t.rc:3.5;S.rep=Math.max(8,Mat
 function addRep(d,why){S.rep=Math.max(0,Math.min(100,(S.rep||0)+d));if(why&&Math.abs(d)>=1.5)toast(`${d>0?'⭐':'💢'} Reputation ${d>0?'+':''}${d.toFixed(1)} — ${why}`)}
 function addHype(d){S.hype=Math.max(0,Math.min(100,(S.hype||0)+d))}
 function chooseService(){const p=pop(),list=SERVICES.map(s=>({s,w:s.w*(s.kind==='style'?1+p*0.15:1)}));let r=Math.random()*list.reduce((a,b)=>a+b.w,0);for(const x of list){r-=x.w;if(r<=0)return x.s}return SERVICES[0]}
-function spawn(){let sv=chooseService();const vipP=((forceVip||S.served>=5&&Math.random()<0.08)&&(forceVip=false,true)&&!customers.some(o=>o.vip&&o.state!=='exit'))?pick(VIPS):null,m=person({top:vipP?vipP.top:undefined,bottom:vipP?vipP.bottom:undefined,shaggy:sv.kind!=='beard'||Math.random()<.5,beard:sv.kind==='beard'||Math.random()<.35});m.position.copy(DOOR_OUT);
+function spawn(){let sv=chooseService();const vipP=((forceVip||S.served>=5&&Math.random()<0.08)&&(forceVip=false,true)&&!customers.some(o=>o.vip&&o.state!=='exit'))?pick(VIPS):null,m=person({top:vipP?vipP.top:undefined,bottom:vipP?vipP.bottom:undefined,shaggy:sv.kind!=='beard'||Math.random()<.5,beard:sv.kind==='beard'||Math.random()<.35});if(Math.random()<0.4)addHat(m);m.position.copy(DOOR_OUT);
  const tr={};custTraits(tr);if(SPEC_KINDS.includes(sv.kind)){const sp=makeSpec(sv.kind),free=S.served>=3&&Math.random()<0.12;if(tr.dens<0.72&&sp.top!=='buzz')sp.fib=true;sv=Object.assign({},sv,{spec:sp,free,name:free?"Barber's choice":specTitle(sp),price:sv.price+specExtra(sp)+(free?3:0)})}
  const el=label('order');el.firstChild.innerHTML=`${sv.kind==='dye'?'🎨 ':''}${sv.free?'✂️ ':''}${sv.name} <em>${fmt(priceOf(sv))}</em>`;{const ln=sv.free?'“Surprise me — you choose!”':sv.spec?specLine(sv.spec):'';if(ln){const d=document.createElement('div');d.className='spl';d.textContent=ln;el.appendChild(d)}}const pat=document.createElement('div');pat.className='pat';pat.innerHTML='<i></i>';el.appendChild(pat);
  const cut=document.createElement('div');cut.className='cut';cut.innerHTML='<i></i>';el.appendChild(cut);
@@ -1451,7 +1452,7 @@ let CINE=null,crowd=[];const fw=[];const v3=(x,y,z)=>new THREE.Vector3(x,y,z);
 function arrival(){document.body.classList.add('cine');cam.out=false;cam.yaw=cam.tYaw=0;
  const pc=new THREE.CatmullRomCurve3([v3(-14,24,-32),v3(12,11,-22),v3(5,3.2,-14.5),v3(0,2.0,-9.4),v3(0,1.9,-6.6),v3(0,2.6,-3.4),v3(-2.6,2.9,5.0)]),
   lc=new THREE.CatmullRomCurve3([v3(0,0,-6),v3(0,2,-6),v3(0,2.6,-6),v3(0,1.8,-4),v3(0,1.6,0),v3(-1,1.2,2),v3(-3.2,0.9,1.2)]);
- for(let k=0;k<9;k++){const x=-3.6+k*0.9,z=-8.5-Math.abs(x)*0.18,m=person({shaggy:Math.random()<.5});m.position.set(x,0,z);m.rotation.y=Math.atan2(-x,-6-z);crowd.push(m)}
+ for(let k=0;k<9;k++){const x=-3.6+k*0.9,z=-8.5-Math.abs(x)*0.18,m=person({shaggy:Math.random()<.5});if(Math.random()<0.6)addHat(m);m.position.set(x,0,z);m.rotation.y=Math.atan2(-x,-6-z);crowd.push(m)}
  const ct=$('cinet'),txt=()=>{ct.innerHTML=`<p>GRAND OPENING</p><h1>${esc(BIZ)}</h1><h2>${esc(T.name)}</h2><div class="s">Every haircut pays <b>${T.mult}×</b> more${T.perk?` · New perk: ${esc(T.perk)}`:''}<br>Fresh start — your money is back to <b>£0</b></div>`;ct.classList.add('on')};
  CINE={t:0,dur:9,pc,lc,ev:[{t:2.2,f:()=>burst()},{t:2.7,f:()=>burst()},{t:3.1,f:txt},{t:3.2,f:()=>burst()},{t:3.8,f:()=>burst()},{t:4.4,f:()=>burst()},{t:5.0,f:()=>burst()},{t:7.2,f:()=>ct.classList.remove('on')}]};
  [523,659,784,1047].forEach((f,i)=>setTimeout(()=>sfx.note(f,.5),2300+i*170))}
@@ -1821,10 +1822,10 @@ function react(c,stars,zs){const bad=zs.filter(z=>z[1]<0.75).map(z=>z[0]);let li
  else if(bad.includes('lineup'))line="Line-up's a bit wonky… 😕";else if(bad.includes('neck'))line="The back's not what I asked for 😒";
  else if(bad.some(b=>['texture','wax','shine','gel','fringe','style','slick','fibres'].includes(b)))line="It's not styled how I wanted… 🤨";else if(bad.some(b=>['fade','taper','burst','base'].includes(b)))line="The fade's a bit patchy 😬";
  else line=stars===3?"It's alright I guess 🙂":'Not what I asked for 😠';
- floatAt(c.mesh.position.clone().setY(2.4),'💬 '+line);const g=c.cutHead&&c.cutHead.g;if(!g)return;const t0=performance.now(),good=stars>=4;(function st(){const t=(performance.now()-t0)/1000;if(t>1.6){g.rotation.set(0,0,0);return}const k=1-t/1.6;if(good)g.rotation.x=Math.sin(t*13)*0.16*k;else g.rotation.y=Math.sin(t*15)*0.3*k;requestAnimationFrame(st)})()}
+ {const bb=document.createElement('div');bb.className='bubble';bb.textContent=line;document.body.appendChild(bb);const t1=performance.now(),hv=new THREE.Vector3();(function mv(){const t=(performance.now()-t1)/1000;if(t>3.6||!c.mesh.parent){bb.remove();return}if(c.cutHead)c.cutHead.g.getWorldPosition(hv);else hv.copy(c.mesh.position).setY(1.7);hv.y+=0.2;const p=toScreen(hv);if(p){bb.style.left=p.x+'px';bb.style.top=p.y+'px';bb.style.display=''}else bb.style.display='none';bb.style.opacity=t>3.2?String(Math.max(0,(3.6-t)/0.4)):'1';requestAnimationFrame(mv)})()}const g=c.cutHead&&c.cutHead.g;if(!g)return;const t0=performance.now(),good=stars>=4;(function st(){const t=(performance.now()-t0)/1000;if(t>1.6){g.rotation.set(0,0,0);return}const k=1-t/1.6;if(good)g.rotation.x=Math.sin(t*13)*0.16*k;else g.rotation.y=Math.sin(t*15)*0.3*k;requestAnimationFrame(st)})()}
 let STRAND=null;function strandTex(){if(STRAND)return STRAND;const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle='#808080';x.fillRect(0,0,128,128);for(let k=0;k<900;k++){const px=Math.random()*128,py=Math.random()*128,l=6+Math.random()*16,v=Math.random()<0.5?40+Math.random()*60:170+Math.random()*80;x.strokeStyle=`rgb(${v|0},${v|0},${v|0})`;x.globalAlpha=0.55;x.lineWidth=1;x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+2,py+l/2,px+(Math.random()-0.5)*4,py+l);x.stroke()}const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.colorSpace=THREE.NoColorSpace;return STRAND=t}
 function buildCutHead(c){const H=c.hair3,u=c.mesh.userData;if(c.cutHead)return c.cutHead;let skin=new THREE.Color('#e0b090');
- const hide=[G.head,G.eye,G.nose,G.hairShort,G.mop,G.hairBack,G.cap,G.beard];c.mesh.traverse(m=>{if(!m.isMesh)return;if(m.geometry===G.head)skin=m.material.color.clone();if(hide.includes(m.geometry)||m===u.quiff)m.visible=false});
+ const hide=[G.head,G.eye,G.nose,G.hairShort,G.mop,G.hairBack,G.cap,G.beard];c.mesh.traverse(m=>{if(!m.isMesh)return;if(m.geometry===G.head)skin=m.material.color.clone();if(hide.includes(m.geometry)||m===u.quiff)m.visible=false});if(u.hat)u.hat.visible=false;
  const g=new THREE.Group();g.position.set(0,1.63,0.005);{const q=c.hs||[1,1,1];g.scale.set(0.103*q[0],0.123*q[1],0.112*q[2])}c.mesh.add(g);
  const hmat=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.92,envMapIntensity:.15});hmat.onBeforeCompile=sh=>{sh.uniforms.strandT={value:strandTex()};sh.uniforms.curlT={value:H.tex==='coily'?1.5:H.curly?1:H.tex==='wavy'?0.5:0};sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute float hm;attribute float gls;varying float vHm;varying float vGls;varying vec2 vSu;').replace('#include <begin_vertex>','#include <begin_vertex>\nvHm=hm;vGls=gls;vSu=uv;');sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D strandT;uniform float curlT;varying float vHm;varying float vGls;varying vec2 vSu;').replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor,0.2,vGls);').replace('#include <color_fragment>','#include <color_fragment>\nvec2 su=vSu*vec2(56.0,30.0);if(curlT>1.2)su=vSu*vec2(120.0,100.0)+vec2(sin(vSu.y*520.0)*0.2,cos(vSu.x*430.0)*0.12);else if(curlT>0.7)su=vSu*vec2(80.0,60.0)+vec2(sin(vSu.y*300.0)*0.15,0.0);else if(curlT>0.2)su=vSu*vec2(56.0,30.0)+vec2(sin(vSu.y*110.0)*0.5,0.0);float sv=texture2D(strandT,su).r;diffuseColor.rgb*=mix(1.0,0.55+sv*0.9,vHm);')};hmat.customProgramCacheKey=()=>'hairhead';const mesh=new THREE.Mesh(H.geo,hmat);mesh.castShadow=true;g.add(mesh);
  const sk=new THREE.MeshStandardMaterial({color:skin,roughness:.6}),dk=new THREE.MeshStandardMaterial({color:'#1a1410',roughness:.4}),hm=new THREE.MeshStandardMaterial({color:u.hairM.color,roughness:.8});
@@ -2020,7 +2021,7 @@ function tick(now){{const rn=performance.now();if(!document.hidden)ST().play+=Ma
  if(!camInit){camera.position.copy(camWant);camInit=true}else camera.position.lerp(camWant,Math.min(1,dt*(cam.blend>0?2.6:cam.out||camera.position.y>3.3?3:9)));
  if(INSIDE&&camera.position.y<3.15&&!cam.out)camera.position.y=Math.min(camera.position.y,3.0);camera.lookAt(cam.out?camT.x*0.3:camT.x,cam.out?0.85:INSIDE?0.85+(2.9-cam.h)*0.55:Math.max(0.6,1.1+(2.7-cam.oh)*0.25),cam.out?camT.z*0.3:camT.z);cineTick(dt);if(CUTG)cutCamTick(dt);
  {const cp=camera.position,outsideCam=cp.y>3.4||Math.abs(cp.x)>8.1||cp.z<-6.1||cp.z>6.1;if(roofG.visible!==outsideCam){roofG.visible=outsideCam;$('labels').style.display=outsideCam?'none':''}$('roofbtn').textContent=cam.out?'Inside':'Outside'}
- updateCars(dt);lotTick(dt);evTick(dt);otherShops(dt);trendTick(dt);camTick(dt);goalT+=dt;if(goalT>1){goalT=0;checkGoals()}if(CLOCK){const d=new Date(),sec=d.getSeconds()+d.getMilliseconds()/1000,mn=d.getMinutes()+sec/60,hr=(d.getHours()%12)+mn/60;CLOCK.s.rotation.z=-sec/60*Math.PI*2;CLOCK.m.rotation.z=-mn/60*Math.PI*2;CLOCK.h.rotation.z=-hr/12*Math.PI*2}
+ updateCars(dt);xmasTick(dt);lotTick(dt);evTick(dt);otherShops(dt);trendTick(dt);camTick(dt);goalT+=dt;if(goalT>1){goalT=0;checkGoals()}if(CLOCK){const d=new Date(),sec=d.getSeconds()+d.getMilliseconds()/1000,mn=d.getMinutes()+sec/60,hr=(d.getHours()%12)+mn/60;CLOCK.s.rotation.z=-sec/60*Math.PI*2;CLOCK.m.rotation.z=-mn/60*Math.PI*2;CLOCK.h.rotation.z=-hr/12*Math.PI*2}
 
  const nearDoor=customers.some(c=>Math.abs(c.mesh.position.z+6)<2.2&&Math.abs(c.mesh.position.x)<1.6)||(Math.abs(P.z+6)<2.2&&Math.abs(P.x)<1.8)||(CINE&&CINE.t>3.5&&CINE.t<7.5);doors.forEach(d=>{d.position.x=lerp(d.position.x,d.userData.s*(nearDoor?1.85:0.62),Math.min(1,dt*5))});
  /* cutting */
@@ -2079,6 +2080,68 @@ function tick(now){{const rn=performance.now();if(!document.hidden)ST().play+=Ma
  if(quality>0)composer.render();else renderer.render(scene,camera);
  if(now>4000&&quality>0){fpsAcc+=dt;fpsN++;if(fpsAcc>2.5){const avg=fpsAcc/fpsN;fpsAcc=fpsN=0;if(avg>0.034&&quality===2){quality=1;gtao.enabled=false}else if(avg>0.034&&quality===1){quality=0;PR=1;renderer.setPixelRatio(1);resize()}}}
  requestAnimationFrame(tick)}
+/* ======================= Christmas update ======================= */
+const XMAS={bulbs:[],t:0,tw:0};
+function addHat(m){const g=new THREE.Group();g.position.set(0,1.742,-0.012);const red=mat('#c8102e',.6),wh=mat('#f6f4ef',.95);
+ const br=new THREE.Mesh(new THREE.TorusGeometry(0.104,0.032,8,22),wh);br.rotation.x=Math.PI/2;br.scale.set(1,1.08,1);g.add(br);
+ const cn=new THREE.Mesh(new THREE.ConeGeometry(0.1,0.25,18,1,true),red);cn.position.set(0,0.1,-0.03);cn.rotation.x=-0.5;cn.castShadow=true;g.add(cn);
+ const tp=new THREE.Mesh(new THREE.SphereGeometry(0.036,12,10),wh);tp.position.set(0,0.19,-0.12);g.add(tp);m.add(g);m.userData.hat=g;return g}
+function snowTex(){const c=cnv(64,64),x=c.getContext('2d'),gr=x.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(0.45,'rgba(255,255,255,.8)');gr.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=gr;x.fillRect(0,0,64,64);return mkTex(c)}
+// falling snow on the high street
+{const N=3600,pos=new Float32Array(N*3),vel=new Float32Array(N*2);const X0=-40,X1=40,Z0=-25,Z1=-6.45;
+ const rs=i=>{pos[i*3]=rnd(X0,X1);pos[i*3+1]=rnd(0,16);pos[i*3+2]=rnd(Z0,Z1);vel[i*2]=rnd(0.7,1.3);vel[i*2+1]=rnd(0,6.28)};for(let i=0;i<N;i++)rs(i);
+ const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ const pts=new THREE.Points(geo,new THREE.PointsMaterial({size:0.13,map:snowTex(),transparent:true,depthWrite:false,opacity:.95,color:'#ffffff'}));pts.frustumCulled=false;scene.add(pts);
+ XMAS.snow=dt=>{const t=XMAS.t;for(let i=0;i<N;i++){const k=i*3;pos[k+1]-=vel[i*2]*dt;pos[k]+=Math.sin(t*0.9+vel[i*2+1])*0.25*dt;pos[k+2]+=Math.cos(t*0.7+vel[i*2+1])*0.12*dt;if(pos[k+1]<0){pos[k]=rnd(X0,X1);pos[k+1]=rnd(14,16);pos[k+2]=rnd(Z0,Z1)}}geo.attributes.position.needsUpdate=true}}
+// fairy lights: one instanced mesh for every bulb in the scene
+function bulbLine(a,b,sag,step,cols){const n=Math.max(2,Math.round(a.distanceTo(b)/step)),pts=[];for(let i=0;i<=n;i++){const t=i/n,p=a.clone().lerp(b,t);p.y-=sag*4*t*(1-t);pts.push(p)}
+ const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:'#1d2a1c'}));scene.add(ln);pts.forEach((p,i)=>XMAS.bulbs.push({p,c:new THREE.Color(cols[i%cols.length]),ph:Math.random()*6.28}))}
+function bulbsBuild(){const n=XMAS.bulbs.length;if(!n)return;const im=new THREE.InstancedMesh(new THREE.SphereGeometry(1,8,6),new THREE.MeshBasicMaterial({color:'#ffffff',toneMapped:false}),n);const M4=new THREE.Matrix4();
+ XMAS.bulbs.forEach((b,i)=>{const s=b.s||0.035;M4.makeScale(s,s*1.25,s).setPosition(b.p);im.setMatrixAt(i,M4);im.setColorAt(i,b.c)});im.frustumCulled=false;scene.add(im);XMAS.im=im}
+const XC=['#ff3b3b','#ffd36a','#3bd16f','#4aa8ff','#ff8a2a','#ffffff'],WARM=['#ffd9a0','#fff1c9'];
+// christmas tree where the coffee machine used to be
+function xmasTree(x,z,s=1){const g=group(x,0,z);g.scale.setScalar(s);C(0.07,0.09,0.4,mat('#4a3020',.9),0,0.2,0,g,10);
+ C(0.32,0.26,0.34,mat('#8c1d1d',.5),0,0.17,0,g,20);
+ const gm=mat('#1d5a33',.85),lay=[[0.78,0.9,0.75],[0.62,0.8,1.25],[0.46,0.7,1.7],[0.3,0.55,2.08]];lay.forEach(([r,h,y])=>{const c=new THREE.Mesh(new THREE.ConeGeometry(r,h,18),gm);c.position.y=y;c.castShadow=true;g.add(c)});
+ const orn=['#c8102e','#e3c063','#d8dde2','#2a5bd7','#c8102e','#e3c063'];for(let i=0;i<34;i++){const t=Math.random(),y=0.45+t*1.85,r=(0.78-0.5*t)*(1-((y-0.45)%0.45)/0.9)*0.92+0.02,a=Math.random()*6.28;const o=new THREE.Mesh(new THREE.SphereGeometry(0.045,10,8),mat(orn[i%orn.length],.15,.8));o.position.set(Math.cos(a)*r,y,Math.sin(a)*r);g.add(o)}
+ g.updateMatrixWorld(true);for(let i=0;i<46;i++){const t=i/46,y=0.45+t*1.8,r=(0.74-0.48*t)*0.95,a=t*6.28*5.5,p=new THREE.Vector3(Math.cos(a)*r,y,Math.sin(a)*r);g.localToWorld(p);XMAS.bulbs.push({p,c:new THREE.Color(WARM[i%2]),ph:Math.random()*6.28,s:0.022})}
+ const sh=new THREE.Shape();for(let i=0;i<10;i++){const r=i%2?0.06:0.15,a=i/10*Math.PI*2+Math.PI/2;const px=Math.cos(a)*r,py=Math.sin(a)*r;i?sh.lineTo(px,py):sh.moveTo(px,py)}sh.closePath();
+ const st=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:0.03,bevelEnabled:true,bevelSize:0.01,bevelThickness:0.01,bevelSegments:1}),mat('#ffd36a',.25,.9,'#ffb92e',1.4));st.position.set(0,2.5,-0.02);g.add(st);
+ [[0.55,0.25,0.4,'#c8102e','#e3c063'],[-0.5,0.3,0.25,'#1d5a33','#c8102e'],[0.2,0.6,-0.5,'#2a5bd7','#f4f1ea'],[-0.35,-0.55,0.3,'#e3c063','#c8102e']].forEach(([px,pz,sz,c1,c2],i)=>{const h=sz*0.8;B(sz,h,sz,mat(c1,.55),px,h/2,pz,g,0.012);B(sz+0.005,h+0.005,0.04,mat(c2,.4),px,h/2,pz,g,0.004);B(0.04,h+0.006,sz+0.006,mat(c2,.4),px,h/2,pz,g,0.004)});return g}
+// wreath
+function wreath(x,y,z,ry=0){const g=group(x,0,z,ry);const w=new THREE.Mesh(new THREE.TorusGeometry(0.3,0.085,10,28),mat('#1d5a33',.85));w.position.y=y;g.add(w);for(let i=0;i<14;i++){const a=i/14*6.28;const b=new THREE.Mesh(new THREE.SphereGeometry(0.028,8,6),mat(i%3?'#c8102e':'#e3c063',.3,.4));b.position.set(Math.cos(a)*0.3,y+Math.sin(a)*0.3,-0.07);g.add(b)}
+ B(0.2,0.1,0.04,mat('#c8102e',.5),0,y-0.3,-0.06,g,0.02);B(0.05,0.2,0.03,mat('#c8102e',.5),-0.05,y-0.42,-0.06,g,0.01);B(0.05,0.2,0.03,mat('#c8102e',.5),0.05,y-0.42,-0.06,g,0.01);return g}
+// snowman
+function snowman(x,z,gy,ry=0){const g=group(x,gy,z,ry),sw=mat('#f7f9fc',.9);[[0.36,0.32],[0.26,0.84],[0.18,1.22]].forEach(([r,y])=>{const s=new THREE.Mesh(new THREE.SphereGeometry(r,20,16),sw);s.position.y=y;s.castShadow=true;g.add(s)});
+ const cm=mat('#151515',.6);[[-0.06,1.27],[0.06,1.27]].forEach(([ex,ey])=>{const e=new THREE.Mesh(new THREE.SphereGeometry(0.022,8,6),cm);e.position.set(ex,ey,-0.16);g.add(e)});for(let i=0;i<3;i++){const b=new THREE.Mesh(new THREE.SphereGeometry(0.025,8,6),cm);b.position.set(0,0.95-i*0.13,-0.25+i*0.012);g.add(b)}
+ const nz=new THREE.Mesh(new THREE.ConeGeometry(0.03,0.16,10),mat('#ff7a1a',.6));nz.rotation.x=-Math.PI/2;nz.position.set(0,1.21,-0.25);g.add(nz);
+ const sc=new THREE.Mesh(new THREE.TorusGeometry(0.17,0.045,8,20),mat('#c8102e',.8));sc.rotation.x=Math.PI/2;sc.position.y=1.05;g.add(sc);B(0.08,0.26,0.03,mat('#c8102e',.8),0.1,0.93,-0.16,g,0.01);
+ C(0.17,0.17,0.02,cm,0,1.37,0,g,18);C(0.11,0.11,0.2,cm,0,1.47,0,g,18);C(0.112,0.112,0.04,mat('#c8102e',.6),0,1.4,0,g,18);
+ [-1,1].forEach(sd=>{const a=new THREE.Mesh(new THREE.CylinderGeometry(0.012,0.016,0.42,6),mat('#5a3a22',.9));a.position.set(sd*0.36,0.92,0);a.rotation.z=sd*1.0;g.add(a)});return g}
+function groundY(x,z,list){RAYC.set(new THREE.Vector3(x,20,z),new THREE.Vector3(0,-1,0));RAYC.far=40;const h=RAYC.intersectObjects(list,false).find(q=>q.point.y<0.45);RAYC.far=Infinity;return h?h.point.y:null}
+// built once the whole street exists
+setTimeout(()=>{try{
+ const cand=[],bx=new THREE.Box3();scene.updateMatrixWorld(true);scene.traverse(o=>{if(!o.isMesh||o.isInstancedMesh)return;let p=o.parent;while(p){if(cars.some(c=>c.g===p))return;p=p.parent}bx.setFromObject(o);if(bx.max.y<0.45&&bx.max.y>-0.3&&(bx.max.x-bx.min.x>1.2||bx.max.z-bx.min.z>1.2)&&bx.max.z>-26&&bx.min.z<-6)cand.push(o)});
+ // a dusting of snow on the pavements and road, with tyre tracks
+ const X0=-40,X1=40,Z0=-25.1,Z1=-6.45,sx=161,sz=64,geo=new THREE.PlaneGeometry(X1-X0,Z1-Z0,sx-1,sz-1);geo.rotateX(-Math.PI/2);const P=geo.attributes.position,uv=geo.attributes.uv;
+ for(let i=0;i<P.count;i++){const x=P.getX(i)+(X0+X1)/2,z=P.getZ(i)+(Z0+Z1)/2;const y=groundY(x,z,cand);P.setXYZ(i,x,y===null?-2:y+0.018,z);uv.setXY(i,(x-X0)/(X1-X0),(z-Z0)/(Z1-Z0))}geo.computeVertexNormals();
+ const c=cnv(1024,512),cx=c.getContext('2d');cx.fillStyle='#000';cx.fillRect(0,0,1024,512);
+ for(let i=0;i<5200;i++){const a=Math.random();cx.fillStyle=`rgba(255,255,255,${0.12+a*0.25})`;cx.beginPath();cx.arc(Math.random()*1024,Math.random()*512,2+Math.random()*12,0,7);cx.fill()}
+ cx.globalCompositeOperation='destination-out';[-16.3,-20.7].forEach(lz=>{[-0.75,0.75].forEach(o=>{const v=(lz+o-Z0)/(Z1-Z0)*512;cx.fillStyle='rgba(0,0,0,.85)';cx.fillRect(0,512-v-9,1024,18)})});cx.globalCompositeOperation='source-over';
+ const am=mkTex(c);am.colorSpace=THREE.NoColorSpace;const sm=new THREE.MeshStandardMaterial({color:'#f2f6fb',roughness:.85,alphaMap:am,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2});
+ const snowG=new THREE.Mesh(geo,sm);snowG.receiveShadow=true;scene.add(snowG);
+ // snowmen on the pavement
+ [[-4.6,-8.7,0.4],[11.2,-8.9,-0.3],[-19,-23.2,Math.PI]].forEach(([x,z,r])=>{const y=groundY(x,z,cand);snowman(x,z,y===null?0.12:y,r+Math.PI)});
+ // strings of lights across the street
+ [-30,-21,-7,7,21,30].forEach((x,i)=>bulbLine(new THREE.Vector3(x,5.4,-6.7),new THREE.Vector3(x+(i%2?2:-2),5.4,-24.9),1.1,0.45,XC));
+ // fairy lights around the shop ceiling
+ const Y=2.92;[[[-7.85,Y,-5.85],[7.85,Y,-5.85]],[[-7.85,Y,5.85],[7.85,Y,5.85]],[[-7.9,Y,-5.8],[-7.9,Y,5.8]],[[7.9,Y,-5.8],[7.9,Y,5.8]]].forEach(([a,b])=>{const A=new THREE.Vector3(...a),Bv=new THREE.Vector3(...b),n=Math.max(1,Math.round(A.distanceTo(Bv)/1.6));for(let k=0;k<n;k++)bulbLine(A.clone().lerp(Bv,k/n),A.clone().lerp(Bv,(k+1)/n),0.16,0.2,k%2?WARM:XC)});
+ bulbsBuild();
+ if(!S.xmasSeen){S.xmasSeen=1;save();setTimeout(()=>toast('🎄 <b>Merry Christmas!</b> It\'s snowing on the high street ❄️'),2500)}
+}catch(e){console.warn('xmas',e)}},300);
+xmasTree(-7.15,-4.45,1.0);doors.forEach(d=>{d.add(wreath(0,1.72,0.1,Math.PI));d.add(wreath(0,1.72,-0.1,0))});
+function xmasTick(dt){XMAS.t+=dt;XMAS.snow&&XMAS.snow(dt);XMAS.tw+=dt;if(XMAS.im&&XMAS.tw>0.12){XMAS.tw=0;const im=XMAS.im,c=new THREE.Color();XMAS.bulbs.forEach((b,i)=>{const k=0.55+0.45*Math.max(0,Math.sin(XMAS.t*2.2+b.ph));im.setColorAt(i,c.copy(b.c).multiplyScalar(k))});im.instanceColor.needsUpdate=true}}
+
 drawHud();hint('Wait for a customer to sit down, then cut their hair.');requestAnimationFrame(tick);
 setTimeout(()=>{INT_Q.forEach(f=>f());INT_Q.length=0},0);
 </script>
